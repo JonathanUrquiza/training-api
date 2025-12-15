@@ -1,0 +1,3 @@
+web: node src/server.js
+release: node src/database/migrate.js
+
