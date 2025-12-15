@@ -1,0 +1,6 @@
+DB_HOST=mysql-funkotest.alwaysdata.net
+DB_PORT=3306
+DB_USER=funkotest
+DB_PASSWORD=rootJonas
+DB_NAME=funkotest_elecciones
+GATEWAY_PORT=8080

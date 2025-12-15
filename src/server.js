@@ -27,13 +27,18 @@ const WorkoutService = require('./services/WorkoutService');
 // Create Express app
 const app = express();
 
+// Trust proxy for Heroku (required for rate limiting)
+if (environment.isProduction) {
+  app.set('trust proxy', 1);
+}
+
 // Security middleware
 app.use(helmet());
 
 // CORS configuration
 app.use(cors({
   origin: environment.isProduction 
-    ? environment.frontendUrl 
+    ? [environment.frontendUrl, /\.vercel\.app$/] 
     : ['http://localhost:3000', 'http://127.0.0.1:3000'],
   credentials: true
 }));
@@ -45,7 +50,9 @@ const limiter = rateLimit({
   message: {
     success: false,
     error: 'Too many requests, please try again later'
-  }
+  },
+  standardHeaders: true,
+  legacyHeaders: false,
 });
 app.use('/api/', limiter);
 
