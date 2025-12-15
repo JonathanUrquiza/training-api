@@ -115,6 +115,11 @@ class RoutineBuilder {
       allowedLevels.includes(ex.nivel?.toLowerCase() || 'principiante')
     );
 
+    // CrossFit block: only select 1 WOD
+    if (blockKey === 'crossfit') {
+      return this.randomSelect(eligibleExercises, 1);
+    }
+
     // Calculate how many exercises based on time
     // Assume average 3-5 minutes per exercise
     const avgExerciseTime = 4;
@@ -169,7 +174,8 @@ class RoutineBuilder {
         key: blockKey,
         name: this.blockNames[blockKey],
         duration: blockTimes[blockKey],
-        exerciseCount: Math.ceil(blockTimes[blockKey] / 4)
+        // CrossFit only has 1 WOD
+        exerciseCount: blockKey === 'crossfit' ? 1 : Math.ceil(blockTimes[blockKey] / 4)
       }))
     };
   }
