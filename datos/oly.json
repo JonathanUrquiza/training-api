@@ -1,0 +1,760 @@
+{
+  "ejercicios_levantamiento_olimpico": {
+    "movimientos_principales": [
+      {
+        "id": 1,
+        "nombre": "Snatch (Arrancada completa)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Avanzado",
+        "tipo": "Movimiento olímpico completo"
+      },
+      {
+        "id": 2,
+        "nombre": "Clean & Jerk (Cargada y Envión completo)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Avanzado",
+        "tipo": "Movimiento olímpico completo"
+      },
+      {
+        "id": 3,
+        "nombre": "Power Snatch (Arrancada de potencia)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Variación de arrancada"
+      },
+      {
+        "id": 4,
+        "nombre": "Power Clean (Cargada de potencia)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Variación de cargada"
+      },
+      {
+        "id": 5,
+        "nombre": "Hang Snatch (Arrancada desde colgado)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Variación de arrancada"
+      },
+      {
+        "id": 6,
+        "nombre": "Hang Clean (Cargada desde colgado)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Variación de cargada"
+      },
+      {
+        "id": 7,
+        "nombre": "Split Jerk (Envión en tijera)",
+        "grupo_muscular": "Hombros, Piernas",
+        "nivel": "Avanzado",
+        "tipo": "Movimiento de envión"
+      },
+      {
+        "id": 8,
+        "nombre": "Push Jerk (Envión de empuje)",
+        "grupo_muscular": "Hombros, Piernas",
+        "nivel": "Intermedio",
+        "tipo": "Movimiento de envión"
+      },
+      {
+        "id": 9,
+        "nombre": "Squat Snatch (Arrancada con sentadilla)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Avanzado",
+        "tipo": "Variación de arrancada"
+      },
+      {
+        "id": 10,
+        "nombre": "Squat Clean (Cargada con sentadilla)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Avanzado",
+        "tipo": "Variación de cargada"
+      }
+    ],
+    "ejercicios_traccion_primero_jalon": [
+      {
+        "id": 11,
+        "nombre": "Snatch Pull (Jalón de arrancada)",
+        "grupo_muscular": "Espalda, Piernas, Traps",
+        "nivel": "Intermedio",
+        "tipo": "Ejercicio de tracción"
+      },
+      {
+        "id": 12,
+        "nombre": "Clean Pull (Jalón de cargada)",
+        "grupo_muscular": "Espalda, Piernas, Traps",
+        "nivel": "Intermedio",
+        "tipo": "Ejercicio de tracción"
+      },
+      {
+        "id": 13,
+        "nombre": "Snatch High Pull (Jalón alto de arrancada)",
+        "grupo_muscular": "Espalda, Traps, Hombros",
+        "nivel": "Intermedio",
+        "tipo": "Ejercicio de tracción"
+      },
+      {
+        "id": 14,
+        "nombre": "Clean High Pull (Jalón alto de cargada)",
+        "grupo_muscular": "Espalda, Traps, Hombros",
+        "nivel": "Intermedio",
+        "tipo": "Ejercicio de tracción"
+      },
+      {
+        "id": 15,
+        "nombre": "Snatch Deadlift (Peso muerto de arrancada)",
+        "grupo_muscular": "Espalda, Piernas",
+        "nivel": "Principiante",
+        "tipo": "Ejercicio de tracción"
+      },
+      {
+        "id": 16,
+        "nombre": "Clean Deadlift (Peso muerto de cargada)",
+        "grupo_muscular": "Espalda, Piernas",
+        "nivel": "Principiante",
+        "tipo": "Ejercicio de tracción"
+      },
+      {
+        "id": 17,
+        "nombre": "Muscle Snatch (Arrancada de fuerza)",
+        "grupo_muscular": "Espalda, Hombros",
+        "nivel": "Avanzado",
+        "tipo": "Ejercicio de tracción"
+      },
+      {
+        "id": 18,
+        "nombre": "Muscle Clean (Cargada de fuerza)",
+        "grupo_muscular": "Espalda, Hombros",
+        "nivel": "Avanzado",
+        "tipo": "Ejercicio de tracción"
+      },
+      {
+        "id": 19,
+        "nombre": "Snatch Pull from Blocks (Jalón desde bloques)",
+        "grupo_muscular": "Espalda, Piernas",
+        "nivel": "Intermedio",
+        "tipo": "Ejercicio de tracción"
+      },
+      {
+        "id": 20,
+        "nombre": "Clean Pull from Blocks (Jalón de cargada desde bloques)",
+        "grupo_muscular": "Espalda, Piernas",
+        "nivel": "Intermedio",
+        "tipo": "Ejercicio de tracción"
+      }
+    ],
+    "ejercicios_sentadillas": [
+      {
+        "id": 21,
+        "nombre": "Front Squat (Sentadilla frontal)",
+        "grupo_muscular": "Cuádriceps, Core",
+        "nivel": "Intermedio",
+        "tipo": "Sentadilla"
+      },
+      {
+        "id": 22,
+        "nombre": "Back Squat (Sentadilla trasera)",
+        "grupo_muscular": "Piernas completas",
+        "nivel": "Principiante",
+        "tipo": "Sentadilla"
+      },
+      {
+        "id": 23,
+        "nombre": "Overhead Squat (Sentadilla sobre cabeza)",
+        "grupo_muscular": "Cuerpo completo, Movilidad",
+        "nivel": "Avanzado",
+        "tipo": "Sentadilla"
+      },
+      {
+        "id": 24,
+        "nombre": "Pause Squat (Sentadilla con pausa)",
+        "grupo_muscular": "Piernas",
+        "nivel": "Intermedio",
+        "tipo": "Sentadilla"
+      },
+      {
+        "id": 25,
+        "nombre": "Box Squat (Sentadilla en cajón)",
+        "grupo_muscular": "Piernas",
+        "nivel": "Intermedio",
+        "tipo": "Sentadilla"
+      },
+      {
+        "id": 26,
+        "nombre": "Jump Squat (Sentadilla con salto)",
+        "grupo_muscular": "Piernas, Explosividad",
+        "nivel": "Intermedio",
+        "tipo": "Sentadilla pliométrica"
+      },
+      {
+        "id": 27,
+        "nombre": "Snatch Grip Overhead Squat",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Avanzado",
+        "tipo": "Sentadilla"
+      },
+      {
+        "id": 28,
+        "nombre": "Clean Grip Front Squat",
+        "grupo_muscular": "Cuádriceps",
+        "nivel": "Intermedio",
+        "tipo": "Sentadilla"
+      },
+      {
+        "id": 29,
+        "nombre": "Drop Squat (Sentadilla de caída)",
+        "grupo_muscular": "Piernas, Técnica",
+        "nivel": "Principiante",
+        "tipo": "Sentadilla técnica"
+      },
+      {
+        "id": 30,
+        "nombre": "Overhead Squat con PVC",
+        "grupo_muscular": "Movilidad, Técnica",
+        "nivel": "Principiante",
+        "tipo": "Ejercicio técnico"
+      }
+    ],
+    "ejercicios_recepcion": [
+      {
+        "id": 31,
+        "nombre": "Snatch Balance (Balance de arrancada)",
+        "grupo_muscular": "Piernas, Hombros",
+        "nivel": "Avanzado",
+        "tipo": "Ejercicio de recepción"
+      },
+      {
+        "id": 32,
+        "nombre": "Heaving Snatch Balance",
+        "grupo_muscular": "Piernas, Hombros",
+        "nivel": "Avanzado",
+        "tipo": "Ejercicio de recepción"
+      },
+      {
+        "id": 33,
+        "nombre": "Drop Snatch (Arrancada de caída)",
+        "grupo_muscular": "Hombros, Técnica",
+        "nivel": "Intermedio",
+        "tipo": "Ejercicio de recepción"
+      },
+      {
+        "id": 34,
+        "nombre": "Tall Snatch (Arrancada de puntillas)",
+        "grupo_muscular": "Técnica, Velocidad",
+        "nivel": "Intermedio",
+        "tipo": "Ejercicio técnico"
+      },
+      {
+        "id": 35,
+        "nombre": "Tall Clean (Cargada de puntillas)",
+        "grupo_muscular": "Técnica, Velocidad",
+        "nivel": "Intermedio",
+        "tipo": "Ejercicio técnico"
+      },
+      {
+        "id": 36,
+        "nombre": "Clean Pull Under (Entrada bajo la barra)",
+        "grupo_muscular": "Técnica, Velocidad",
+        "nivel": "Intermedio",
+        "tipo": "Ejercicio técnico"
+      },
+      {
+        "id": 37,
+        "nombre": "Snatch Pull Under",
+        "grupo_muscular": "Técnica, Velocidad",
+        "nivel": "Intermedio",
+        "tipo": "Ejercicio técnico"
+      },
+      {
+        "id": 38,
+        "nombre": "Split Jerk Balance",
+        "grupo_muscular": "Piernas, Balance",
+        "nivel": "Intermedio",
+        "tipo": "Ejercicio de envión"
+      },
+      {
+        "id": 39,
+        "nombre": "Jerk Dip",
+        "grupo_muscular": "Piernas, Core",
+        "nivel": "Principiante",
+        "tipo": "Ejercicio de envión"
+      },
+      {
+        "id": 40,
+        "nombre": "Jerk Dip + Drive",
+        "grupo_muscular": "Piernas, Explosividad",
+        "nivel": "Principiante",
+        "tipo": "Ejercicio de envión"
+      }
+    ],
+    "complejos_y_combinaciones": [
+      {
+        "id": 41,
+        "nombre": "Complejo Snatch (Pull + Hang + Full)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Avanzado",
+        "tipo": "Complejo"
+      },
+      {
+        "id": 42,
+        "nombre": "Complejo Clean (Pull + Hang + Full + Jerk)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Avanzado",
+        "tipo": "Complejo"
+      },
+      {
+        "id": 43,
+        "nombre": "Clean + Front Squat + Jerk",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Avanzado",
+        "tipo": "Complejo"
+      },
+      {
+        "id": 44,
+        "nombre": "Snatch + Overhead Squat x2",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Avanzado",
+        "tipo": "Complejo"
+      },
+      {
+        "id": 45,
+        "nombre": "Hang Snatch + Snatch",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Complejo"
+      },
+      {
+        "id": 46,
+        "nombre": "Power Clean + Clean",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Complejo"
+      },
+      {
+        "id": 47,
+        "nombre": "Clean Pull + Clean + Jerk",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Avanzado",
+        "tipo": "Complejo"
+      },
+      {
+        "id": 48,
+        "nombre": "Snatch Deadlift + Hang Snatch",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Complejo"
+      },
+      {
+        "id": 49,
+        "nombre": "3 Position Clean (Suelo, Rodilla, Cadera)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Avanzado",
+        "tipo": "Complejo"
+      },
+      {
+        "id": 50,
+        "nombre": "3 Position Snatch (Suelo, Rodilla, Cadera)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Avanzado",
+        "tipo": "Complejo"
+      }
+    ],
+    "ejercicios_desde_posiciones": [
+      {
+        "id": 51,
+        "nombre": "Hang Snatch from Knee (Arrancada desde rodillas)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Posición específica"
+      },
+      {
+        "id": 52,
+        "nombre": "Hang Clean from Knee (Cargada desde rodillas)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Posición específica"
+      },
+      {
+        "id": 53,
+        "nombre": "Hang Snatch from Hip (Arrancada desde cadera)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Posición específica"
+      },
+      {
+        "id": 54,
+        "nombre": "Hang Clean from Hip (Cargada desde cadera)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Posición específica"
+      },
+      {
+        "id": 55,
+        "nombre": "Snatch from Blocks (Position 1)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Desde bloques"
+      },
+      {
+        "id": 56,
+        "nombre": "Clean from Blocks (Position 1)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Desde bloques"
+      },
+      {
+        "id": 57,
+        "nombre": "Snatch from Blocks (Position 2)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Desde bloques"
+      },
+      {
+        "id": 58,
+        "nombre": "Clean from Blocks (Position 2)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Desde bloques"
+      },
+      {
+        "id": 59,
+        "nombre": "Deficit Snatch (Arrancada desde déficit)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Avanzado",
+        "tipo": "Variación avanzada"
+      },
+      {
+        "id": 60,
+        "nombre": "Deficit Clean (Cargada desde déficit)",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Avanzado",
+        "tipo": "Variación avanzada"
+      }
+    ],
+    "ejercicios_fuerza_accesoria": [
+      {
+        "id": 61,
+        "nombre": "Push Press (Press de empuje)",
+        "grupo_muscular": "Hombros, Piernas",
+        "nivel": "Principiante",
+        "tipo": "Accesorio de empuje"
+      },
+      {
+        "id": 62,
+        "nombre": "Behind the Neck Press (Press tras nuca)",
+        "grupo_muscular": "Hombros",
+        "nivel": "Intermedio",
+        "tipo": "Accesorio de empuje"
+      },
+      {
+        "id": 63,
+        "nombre": "Snatch Grip Push Press",
+        "grupo_muscular": "Hombros, Traps",
+        "nivel": "Intermedio",
+        "tipo": "Accesorio de empuje"
+      },
+      {
+        "id": 64,
+        "nombre": "Clean Grip Overhead Press",
+        "grupo_muscular": "Hombros",
+        "nivel": "Principiante",
+        "tipo": "Accesorio de empuje"
+      },
+      {
+        "id": 65,
+        "nombre": "Good Mornings",
+        "grupo_muscular": "Espalda baja, Isquiotibiales",
+        "nivel": "Intermedio",
+        "tipo": "Accesorio de espalda"
+      },
+      {
+        "id": 66,
+        "nombre": "Romanian Deadlift",
+        "grupo_muscular": "Isquiotibiales, Espalda baja",
+        "nivel": "Principiante",
+        "tipo": "Accesorio de espalda"
+      },
+      {
+        "id": 67,
+        "nombre": "Snatch Grip Romanian Deadlift",
+        "grupo_muscular": "Isquiotibiales, Espalda",
+        "nivel": "Intermedio",
+        "tipo": "Accesorio de espalda"
+      },
+      {
+        "id": 68,
+        "nombre": "Shrugs with Snatch Grip (Encogimientos)",
+        "grupo_muscular": "Traps",
+        "nivel": "Principiante",
+        "tipo": "Accesorio de traps"
+      },
+      {
+        "id": 69,
+        "nombre": "Barbell Row (Remo con barra)",
+        "grupo_muscular": "Espalda",
+        "nivel": "Principiante",
+        "tipo": "Accesorio de espalda"
+      },
+      {
+        "id": 70,
+        "nombre": "Pendlay Row",
+        "grupo_muscular": "Espalda",
+        "nivel": "Intermedio",
+        "tipo": "Accesorio de espalda"
+      }
+    ],
+    "ejercicios_tecnica_movilidad": [
+      {
+        "id": 71,
+        "nombre": "Overhead Squat con tubo PVC",
+        "grupo_muscular": "Movilidad completa",
+        "nivel": "Principiante",
+        "tipo": "Técnica/Movilidad"
+      },
+      {
+        "id": 72,
+        "nombre": "Snatch Balance con PVC",
+        "grupo_muscular": "Técnica",
+        "nivel": "Principiante",
+        "tipo": "Técnica/Movilidad"
+      },
+      {
+        "id": 73,
+        "nombre": "Burgener Warm-up",
+        "grupo_muscular": "Técnica de arrancada",
+        "nivel": "Principiante",
+        "tipo": "Técnica/Calentamiento"
+      },
+      {
+        "id": 74,
+        "nombre": "Snatch Press con barra vacía",
+        "grupo_muscular": "Hombros, Técnica",
+        "nivel": "Principiante",
+        "tipo": "Técnica"
+      },
+      {
+        "id": 75,
+        "nombre": "Sots Press (Press en sentadilla profunda)",
+        "grupo_muscular": "Hombros, Movilidad",
+        "nivel": "Avanzado",
+        "tipo": "Fuerza/Movilidad"
+      },
+      {
+        "id": 76,
+        "nombre": "Snatch Grip Behind Neck Press",
+        "grupo_muscular": "Hombros, Traps",
+        "nivel": "Intermedio",
+        "tipo": "Accesorio"
+      },
+      {
+        "id": 77,
+        "nombre": "Empty Bar Muscle Snatch",
+        "grupo_muscular": "Técnica",
+        "nivel": "Principiante",
+        "tipo": "Técnica"
+      },
+      {
+        "id": 78,
+        "nombre": "Jerk Footwork Drills",
+        "grupo_muscular": "Técnica de envión",
+        "nivel": "Principiante",
+        "tipo": "Técnica"
+      },
+      {
+        "id": 79,
+        "nombre": "Split Stance Hold",
+        "grupo_muscular": "Estabilidad, Balance",
+        "nivel": "Principiante",
+        "tipo": "Técnica"
+      },
+      {
+        "id": 80,
+        "nombre": "Overhead Walking Lunges",
+        "grupo_muscular": "Piernas, Estabilidad",
+        "nivel": "Intermedio",
+        "tipo": "Accesorio"
+      }
+    ],
+    "ejercicios_potencia_explosividad": [
+      {
+        "id": 81,
+        "nombre": "Box Jumps (Saltos a cajón)",
+        "grupo_muscular": "Piernas, Explosividad",
+        "nivel": "Principiante",
+        "tipo": "Pliométrico"
+      },
+      {
+        "id": 82,
+        "nombre": "Broad Jumps (Saltos de longitud)",
+        "grupo_muscular": "Piernas, Explosividad",
+        "nivel": "Principiante",
+        "tipo": "Pliométrico"
+      },
+      {
+        "id": 83,
+        "nombre": "Depth Jumps (Saltos de profundidad)",
+        "grupo_muscular": "Piernas, Potencia reactiva",
+        "nivel": "Avanzado",
+        "tipo": "Pliométrico"
+      },
+      {
+        "id": 84,
+        "nombre": "Medicine Ball Slams",
+        "grupo_muscular": "Core, Potencia",
+        "nivel": "Principiante",
+        "tipo": "Explosivo"
+      },
+      {
+        "id": 85,
+        "nombre": "Medicine Ball Overhead Throws",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Principiante",
+        "tipo": "Explosivo"
+      },
+      {
+        "id": 86,
+        "nombre": "Kettlebell Swings",
+        "grupo_muscular": "Cadena posterior",
+        "nivel": "Principiante",
+        "tipo": "Explosivo"
+      },
+      {
+        "id": 87,
+        "nombre": "Kettlebell Snatch",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Explosivo"
+      },
+      {
+        "id": 88,
+        "nombre": "Dumbbell Snatch",
+        "grupo_muscular": "Cuerpo completo",
+        "nivel": "Intermedio",
+        "tipo": "Explosivo"
+      },
+      {
+        "id": 89,
+        "nombre": "Speed Deadlifts (50-60% 1RM)",
+        "grupo_muscular": "Cadena posterior",
+        "nivel": "Intermedio",
+        "tipo": "Velocidad"
+      },
+      {
+        "id": 90,
+        "nombre": "Band-Resisted Jumps",
+        "grupo_muscular": "Piernas, Explosividad",
+        "nivel": "Intermedio",
+        "tipo": "Pliométrico"
+      }
+    ],
+    "ejercicios_core_estabilidad": [
+      {
+        "id": 91,
+        "nombre": "Overhead Plate Hold",
+        "grupo_muscular": "Hombros, Core",
+        "nivel": "Principiante",
+        "tipo": "Isométrico"
+      },
+      {
+        "id": 92,
+        "nombre": "Front Rack Hold",
+        "grupo_muscular": "Core, Postura",
+        "nivel": "Principiante",
+        "tipo": "Isométrico"
+      },
+      {
+        "id": 93,
+        "nombre": "Farmer's Walks",
+        "grupo_muscular": "Core, Agarre",
+        "nivel": "Principiante",
+        "tipo": "Carga"
+      },
+      {
+        "id": 94,
+        "nombre": "Overhead Carries",
+        "grupo_muscular": "Hombros, Core",
+        "nivel": "Intermedio",
+        "tipo": "Carga"
+      },
+      {
+        "id": 95,
+        "nombre": "Turkish Get-Ups",
+        "grupo_muscular": "Cuerpo completo, Estabilidad",
+        "nivel": "Intermedio",
+        "tipo": "Funcional"
+      },
+      {
+        "id": 96,
+        "nombre": "Pallof Press",
+        "grupo_muscular": "Core, Anti-rotación",
+        "nivel": "Principiante",
+        "tipo": "Estabilidad"
+      },
+      {
+        "id": 97,
+        "nombre": "Hollow Body Rocks",
+        "grupo_muscular": "Core",
+        "nivel": "Principiante",
+        "tipo": "Core"
+      },
+      {
+        "id": 98,
+        "nombre": "GHD Sit-ups",
+        "grupo_muscular": "Abdominales, Hip flexors",
+        "nivel": "Intermedio",
+        "tipo": "Core"
+      },
+      {
+        "id": 99,
+        "nombre": "GHD Back Extensions",
+        "grupo_muscular": "Espalda baja, Glúteos",
+        "nivel": "Principiante",
+        "tipo": "Cadena posterior"
+      },
+      {
+        "id": 100,
+        "nombre": "Weighted Planks",
+        "grupo_muscular": "Core",
+        "nivel": "Intermedio",
+        "tipo": "Isométrico"
+      }
+    ],
+    "estructura_entrenamiento": {
+      "fases_sesion": {
+        "fase_1": "Calentamiento general (5-10 min cardio ligero)",
+        "fase_2": "Movilidad dinámica y específica (10-15 min)",
+        "fase_3": "Técnica con barra vacía/PVC (10-15 min)",
+        "fase_4": "Ejercicios olímpicos principales (30-40 min)",
+        "fase_5": "Fuerza accesoria (15-20 min)",
+        "fase_6": "Enfriamiento y estiramientos (10-15 min)"
+      },
+      "niveles_intensidad": {
+        "tecnica": "50-70% del 1RM, enfoque en forma perfecta",
+        "fuerza": "80-95% del 1RM, 1-3 repeticiones",
+        "potencia": "70-85% del 1RM, 2-4 repeticiones con máxima velocidad",
+        "volumen": "65-75% del 1RM, 3-5 repeticiones"
+      },
+      "frecuencia_semanal": {
+        "principiante": "3-4 sesiones por semana",
+        "intermedio": "4-5 sesiones por semana",
+        "avanzado": "5-6 sesiones por semana con splits específicos"
+      },
+      "periodizacion": {
+        "microciclo": "1 semana (variación diaria de intensidad)",
+        "mesociclo": "4-6 semanas (desarrollo de capacidad específica)",
+        "macrociclo": "12-16 semanas (preparación para competencia)"
+      }
+    },
+    "recomendaciones_criticas": {
+      "coaching": "Es ESENCIAL aprender con un coach certificado en levantamiento olímpico",
+      "progresion": "Domina la técnica con barra vacía antes de añadir peso",
+      "video_analisis": "Grábate regularmente para analizar y corregir técnica",
+      "movilidad": "Trabaja movilidad de tobillo, cadera y hombros diariamente",
+      "recuperacion": "Prioriza sueño (8+ horas) y nutrición adecuada",
+      "calzado": "Usa zapatos específicos de levantamiento olímpico (weightlifting shoes)",
+      "equipamiento": "Usa cinturón, muñequeras y rodilleras cuando sea apropiado",
+      "seguridad": "Siempre calienta adecuadamente y respeta los límites de tu técnica"
+    }
+  }
+}

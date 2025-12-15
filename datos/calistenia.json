@@ -1,0 +1,621 @@
+{
+  "ejercicios_calistenia": {
+    "pecho_y_empuje": [
+      {
+        "id": 1,
+        "nombre": "Flexiones regulares",
+        "grupo_muscular": "Pecho",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 2,
+        "nombre": "Flexiones diamante",
+        "grupo_muscular": "Pecho, Tríceps",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 3,
+        "nombre": "Flexiones abiertas",
+        "grupo_muscular": "Pecho",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 4,
+        "nombre": "Flexiones declinadas",
+        "grupo_muscular": "Pecho superior",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 5,
+        "nombre": "Flexiones inclinadas",
+        "grupo_muscular": "Pecho",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 6,
+        "nombre": "Flexiones con palmada",
+        "grupo_muscular": "Pecho",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 7,
+        "nombre": "Flexiones arqueras",
+        "grupo_muscular": "Pecho",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 8,
+        "nombre": "Flexiones pseudo planche",
+        "grupo_muscular": "Pecho, Hombros",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 9,
+        "nombre": "Flexiones a una mano",
+        "grupo_muscular": "Pecho",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 10,
+        "nombre": "Flexiones explosivas",
+        "grupo_muscular": "Pecho",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 11,
+        "nombre": "Flexiones spiderman",
+        "grupo_muscular": "Pecho, Core",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 12,
+        "nombre": "Flexiones pike",
+        "grupo_muscular": "Hombros, Pecho",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 13,
+        "nombre": "Flexiones hindú",
+        "grupo_muscular": "Pecho, Hombros",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 14,
+        "nombre": "Flexiones con rotación",
+        "grupo_muscular": "Pecho, Core",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 15,
+        "nombre": "Flexiones caminando",
+        "grupo_muscular": "Pecho",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 16,
+        "nombre": "Flexiones con pausa",
+        "grupo_muscular": "Pecho",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 17,
+        "nombre": "Flexiones negativas",
+        "grupo_muscular": "Pecho",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 18,
+        "nombre": "Flexiones en T",
+        "grupo_muscular": "Pecho, Core",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 19,
+        "nombre": "Flexiones supermán",
+        "grupo_muscular": "Pecho",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 20,
+        "nombre": "Fondos en paralelas",
+        "grupo_muscular": "Pecho, Tríceps",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 21,
+        "nombre": "Fondos en banco",
+        "grupo_muscular": "Tríceps",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 22,
+        "nombre": "Fondos búlgaros",
+        "grupo_muscular": "Tríceps",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 23,
+        "nombre": "Flexiones typewriter",
+        "grupo_muscular": "Pecho",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 24,
+        "nombre": "Flexiones con elevación de pierna",
+        "grupo_muscular": "Pecho, Core",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 25,
+        "nombre": "Flexiones en anillas",
+        "grupo_muscular": "Pecho",
+        "nivel": "Avanzado"
+      }
+    ],
+    "espalda_y_jalon": [
+      {
+        "id": 26,
+        "nombre": "Dominadas pronadas",
+        "grupo_muscular": "Espalda",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 27,
+        "nombre": "Dominadas supinas (chin-ups)",
+        "grupo_muscular": "Espalda, Bíceps",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 28,
+        "nombre": "Dominadas neutras",
+        "grupo_muscular": "Espalda",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 29,
+        "nombre": "Dominadas abiertas",
+        "grupo_muscular": "Espalda",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 30,
+        "nombre": "Dominadas cerradas",
+        "grupo_muscular": "Espalda, Bíceps",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 31,
+        "nombre": "Dominadas arqueras",
+        "grupo_muscular": "Espalda",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 32,
+        "nombre": "Dominadas con palmada",
+        "grupo_muscular": "Espalda",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 33,
+        "nombre": "Dominadas a una mano",
+        "grupo_muscular": "Espalda",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 34,
+        "nombre": "Dominadas negativas",
+        "grupo_muscular": "Espalda",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 35,
+        "nombre": "Dominadas australianas",
+        "grupo_muscular": "Espalda",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 36,
+        "nombre": "Remo invertido",
+        "grupo_muscular": "Espalda",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 37,
+        "nombre": "Remo archer",
+        "grupo_muscular": "Espalda",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 38,
+        "nombre": "Muscle-ups",
+        "grupo_muscular": "Espalda, Pecho",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 39,
+        "nombre": "Dominadas typewriter",
+        "grupo_muscular": "Espalda",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 40,
+        "nombre": "Dominadas L-sit",
+        "grupo_muscular": "Espalda, Core",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 41,
+        "nombre": "Pull-overs en barra",
+        "grupo_muscular": "Espalda",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 42,
+        "nombre": "Dominadas commando",
+        "grupo_muscular": "Espalda",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 43,
+        "nombre": "Dominadas con pausa",
+        "grupo_muscular": "Espalda",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 44,
+        "nombre": "Skin the cat",
+        "grupo_muscular": "Espalda, Core",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 45,
+        "nombre": "Dominadas explosivas",
+        "grupo_muscular": "Espalda",
+        "nivel": "Avanzado"
+      }
+    ],
+    "core_y_abdominales": [
+      {
+        "id": 46,
+        "nombre": "Plancha frontal",
+        "grupo_muscular": "Core",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 47,
+        "nombre": "Plancha lateral",
+        "grupo_muscular": "Core, Oblicuos",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 48,
+        "nombre": "Plancha con elevación de brazo",
+        "grupo_muscular": "Core",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 49,
+        "nombre": "Plancha dinámica",
+        "grupo_muscular": "Core",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 50,
+        "nombre": "Mountain climbers",
+        "grupo_muscular": "Core, Cardio",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 51,
+        "nombre": "Crunches",
+        "grupo_muscular": "Abdominales",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 52,
+        "nombre": "Crunches bicicleta",
+        "grupo_muscular": "Abdominales, Oblicuos",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 53,
+        "nombre": "Elevaciones de piernas",
+        "grupo_muscular": "Abdominales inferiores",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 54,
+        "nombre": "Elevaciones de piernas colgado",
+        "grupo_muscular": "Abdominales",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 55,
+        "nombre": "Toes to bar",
+        "grupo_muscular": "Abdominales",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 56,
+        "nombre": "Windshield wipers",
+        "grupo_muscular": "Core, Oblicuos",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 57,
+        "nombre": "Dragon flags",
+        "grupo_muscular": "Core",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 58,
+        "nombre": "Hollow body hold",
+        "grupo_muscular": "Core",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 59,
+        "nombre": "V-ups",
+        "grupo_muscular": "Abdominales",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 60,
+        "nombre": "Russian twists",
+        "grupo_muscular": "Oblicuos",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 61,
+        "nombre": "Dead bug",
+        "grupo_muscular": "Core",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 62,
+        "nombre": "Bird dog",
+        "grupo_muscular": "Core, Espalda baja",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 63,
+        "nombre": "L-sit en suelo",
+        "grupo_muscular": "Core",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 64,
+        "nombre": "L-sit en paralelas",
+        "grupo_muscular": "Core",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 65,
+        "nombre": "Plancha lateral con rotación",
+        "grupo_muscular": "Core, Oblicuos",
+        "nivel": "Intermedio"
+      }
+    ],
+    "piernas": [
+      {
+        "id": 66,
+        "nombre": "Sentadillas",
+        "grupo_muscular": "Piernas",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 67,
+        "nombre": "Sentadillas búlgaras",
+        "grupo_muscular": "Piernas",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 68,
+        "nombre": "Sentadillas pistol",
+        "grupo_muscular": "Piernas",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 69,
+        "nombre": "Sentadillas jump",
+        "grupo_muscular": "Piernas, Cardio",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 70,
+        "nombre": "Sentadillas sissy",
+        "grupo_muscular": "Cuádriceps",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 71,
+        "nombre": "Sentadillas arqueras",
+        "grupo_muscular": "Piernas",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 72,
+        "nombre": "Sentadillas isométricas",
+        "grupo_muscular": "Piernas",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 73,
+        "nombre": "Zancadas",
+        "grupo_muscular": "Piernas",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 74,
+        "nombre": "Zancadas caminando",
+        "grupo_muscular": "Piernas",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 75,
+        "nombre": "Zancadas laterales",
+        "grupo_muscular": "Piernas, Glúteos",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 76,
+        "nombre": "Zancadas inversas",
+        "grupo_muscular": "Piernas",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 77,
+        "nombre": "Step-ups",
+        "grupo_muscular": "Piernas",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 78,
+        "nombre": "Elevaciones de talones",
+        "grupo_muscular": "Pantorrillas",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 79,
+        "nombre": "Elevaciones de talones a una pierna",
+        "grupo_muscular": "Pantorrillas",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 80,
+        "nombre": "Puente de glúteos",
+        "grupo_muscular": "Glúteos",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 81,
+        "nombre": "Puente a una pierna",
+        "grupo_muscular": "Glúteos",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 82,
+        "nombre": "Nordic curls",
+        "grupo_muscular": "Isquiotibiales",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 83,
+        "nombre": "Skater jumps",
+        "grupo_muscular": "Piernas, Cardio",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 84,
+        "nombre": "Saltos de caja",
+        "grupo_muscular": "Piernas, Explosividad",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 85,
+        "nombre": "Sentadilla shrimp",
+        "grupo_muscular": "Piernas",
+        "nivel": "Avanzado"
+      }
+    ],
+    "hombros_y_accesorios": [
+      {
+        "id": 86,
+        "nombre": "Pike push-ups",
+        "grupo_muscular": "Hombros",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 87,
+        "nombre": "Handstand push-ups",
+        "grupo_muscular": "Hombros",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 88,
+        "nombre": "Wall walks",
+        "grupo_muscular": "Hombros, Core",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 89,
+        "nombre": "Pino estático",
+        "grupo_muscular": "Hombros, Core",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 90,
+        "nombre": "Plancha (planche) lean",
+        "grupo_muscular": "Hombros, Core",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 91,
+        "nombre": "Elevaciones laterales en postura",
+        "grupo_muscular": "Hombros",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 92,
+        "nombre": "Face pulls con banda",
+        "grupo_muscular": "Hombros posteriores",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 93,
+        "nombre": "YTW en suelo",
+        "grupo_muscular": "Hombros, Espalda alta",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 94,
+        "nombre": "Scapular pulls",
+        "grupo_muscular": "Hombros, Escápulas",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 95,
+        "nombre": "Scapular push-ups",
+        "grupo_muscular": "Hombros, Escápulas",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 96,
+        "nombre": "Dips verticales",
+        "grupo_muscular": "Hombros, Tríceps",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 97,
+        "nombre": "Pseudo planche push-ups",
+        "grupo_muscular": "Hombros, Pecho",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 98,
+        "nombre": "Tuck planche hold",
+        "grupo_muscular": "Hombros, Core",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 99,
+        "nombre": "Crow pose",
+        "grupo_muscular": "Hombros, Core",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 100,
+        "nombre": "Handstand hold",
+        "grupo_muscular": "Hombros, Core",
+        "nivel": "Avanzado"
+      }
+    ],
+    "recomendaciones": {
+      "calentamiento": "5-10 minutos de movilidad articular",
+      "tecnica": "Prioriza la técnica correcta sobre la cantidad de repeticiones",
+      "descanso": "48 horas entre entrenamientos del mismo grupo muscular",
+      "progresion": "Avanza gradualmente en dificultad",
+      "estiramiento": "Dedica 10 minutos a estirar después del entrenamiento"
+    }
+  }
+}

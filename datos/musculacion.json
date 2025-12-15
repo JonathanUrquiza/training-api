@@ -1,0 +1,629 @@
+{
+  "ejercicios_musculacion": {
+    "pecho_y_empuje": [
+      {
+        "id": 1,
+        "nombre": "Press de banca plano con barra",
+        "grupo_muscular": "Pecho",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 2,
+        "nombre": "Press de banca inclinado con barra",
+        "grupo_muscular": "Pecho superior",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 3,
+        "nombre": "Press de banca declinado con barra",
+        "grupo_muscular": "Pecho inferior",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 4,
+        "nombre": "Press de banca con mancuernas",
+        "grupo_muscular": "Pecho",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 5,
+        "nombre": "Press inclinado con mancuernas",
+        "grupo_muscular": "Pecho superior",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 6,
+        "nombre": "Press declinado con mancuernas",
+        "grupo_muscular": "Pecho inferior",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 7,
+        "nombre": "Aperturas con mancuernas plano",
+        "grupo_muscular": "Pecho",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 8,
+        "nombre": "Aperturas inclinadas con mancuernas",
+        "grupo_muscular": "Pecho superior",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 9,
+        "nombre": "Aperturas en polea (cable crossover)",
+        "grupo_muscular": "Pecho",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 10,
+        "nombre": "Pullover con mancuerna",
+        "grupo_muscular": "Pecho, Dorsal",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 11,
+        "nombre": "Press de pecho en máquina",
+        "grupo_muscular": "Pecho",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 12,
+        "nombre": "Peck deck (mariposa)",
+        "grupo_muscular": "Pecho",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 13,
+        "nombre": "Press de banca cerrado",
+        "grupo_muscular": "Tríceps, Pecho",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 14,
+        "nombre": "Press guillotina",
+        "grupo_muscular": "Pecho superior",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 15,
+        "nombre": "Fondos en paralelas con lastre",
+        "grupo_muscular": "Pecho, Tríceps",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 16,
+        "nombre": "Press Svend",
+        "grupo_muscular": "Pecho",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 17,
+        "nombre": "Landmine press",
+        "grupo_muscular": "Pecho, Hombros",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 18,
+        "nombre": "Aperturas en polea baja",
+        "grupo_muscular": "Pecho superior",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 19,
+        "nombre": "Aperturas en polea alta",
+        "grupo_muscular": "Pecho inferior",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 20,
+        "nombre": "Press con agarre neutro",
+        "grupo_muscular": "Pecho",
+        "nivel": "Intermedio"
+      }
+    ],
+    "espalda_y_jalon": [
+      {
+        "id": 21,
+        "nombre": "Dominadas con lastre",
+        "grupo_muscular": "Espalda",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 22,
+        "nombre": "Jalón al pecho con polea",
+        "grupo_muscular": "Espalda",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 23,
+        "nombre": "Jalón tras nuca",
+        "grupo_muscular": "Espalda",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 24,
+        "nombre": "Remo con barra",
+        "grupo_muscular": "Espalda",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 25,
+        "nombre": "Remo con mancuerna a una mano",
+        "grupo_muscular": "Espalda",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 26,
+        "nombre": "Remo en T",
+        "grupo_muscular": "Espalda",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 27,
+        "nombre": "Remo en polea baja",
+        "grupo_muscular": "Espalda",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 28,
+        "nombre": "Remo Pendlay",
+        "grupo_muscular": "Espalda",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 29,
+        "nombre": "Peso muerto convencional",
+        "grupo_muscular": "Espalda, Piernas",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 30,
+        "nombre": "Peso muerto rumano",
+        "grupo_muscular": "Isquiotibiales, Espalda baja",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 31,
+        "nombre": "Peso muerto sumo",
+        "grupo_muscular": "Espalda, Piernas",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 32,
+        "nombre": "Pullover en polea",
+        "grupo_muscular": "Dorsal",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 33,
+        "nombre": "Face pulls",
+        "grupo_muscular": "Espalda alta, Hombros",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 34,
+        "nombre": "Jalón con agarre cerrado",
+        "grupo_muscular": "Espalda",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 35,
+        "nombre": "Remo en máquina",
+        "grupo_muscular": "Espalda",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 36,
+        "nombre": "Seal row",
+        "grupo_muscular": "Espalda",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 37,
+        "nombre": "Rack pulls",
+        "grupo_muscular": "Espalda alta, Traps",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 38,
+        "nombre": "Remo Meadows",
+        "grupo_muscular": "Espalda",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 39,
+        "nombre": "Jalón con cuerda",
+        "grupo_muscular": "Dorsal",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 40,
+        "nombre": "Buenos días",
+        "grupo_muscular": "Espalda baja, Isquiotibiales",
+        "nivel": "Intermedio"
+      }
+    ],
+    "hombros": [
+      {
+        "id": 41,
+        "nombre": "Press militar con barra",
+        "grupo_muscular": "Hombros",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 42,
+        "nombre": "Press Arnold",
+        "grupo_muscular": "Hombros",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 43,
+        "nombre": "Press con mancuernas sentado",
+        "grupo_muscular": "Hombros",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 44,
+        "nombre": "Elevaciones laterales con mancuernas",
+        "grupo_muscular": "Hombros laterales",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 45,
+        "nombre": "Elevaciones frontales con barra",
+        "grupo_muscular": "Hombros frontales",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 46,
+        "nombre": "Elevaciones frontales con mancuernas",
+        "grupo_muscular": "Hombros frontales",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 47,
+        "nombre": "Pájaros (elevaciones posteriores)",
+        "grupo_muscular": "Hombros posteriores",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 48,
+        "nombre": "Press Bradford",
+        "grupo_muscular": "Hombros",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 49,
+        "nombre": "Remo al mentón",
+        "grupo_muscular": "Hombros, Traps",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 50,
+        "nombre": "Press en máquina",
+        "grupo_muscular": "Hombros",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 51,
+        "nombre": "Elevaciones laterales en polea",
+        "grupo_muscular": "Hombros laterales",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 52,
+        "nombre": "Pájaros en polea",
+        "grupo_muscular": "Hombros posteriores",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 53,
+        "nombre": "Encogimientos con barra",
+        "grupo_muscular": "Traps",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 54,
+        "nombre": "Encogimientos con mancuernas",
+        "grupo_muscular": "Traps",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 55,
+        "nombre": "Press push",
+        "grupo_muscular": "Hombros",
+        "nivel": "Avanzado"
+      }
+    ],
+    "brazos": [
+      {
+        "id": 56,
+        "nombre": "Curl de bíceps con barra",
+        "grupo_muscular": "Bíceps",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 57,
+        "nombre": "Curl con mancuernas",
+        "grupo_muscular": "Bíceps",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 58,
+        "nombre": "Curl martillo",
+        "grupo_muscular": "Bíceps, Braquial",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 59,
+        "nombre": "Curl concentrado",
+        "grupo_muscular": "Bíceps",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 60,
+        "nombre": "Curl Scott (predicador)",
+        "grupo_muscular": "Bíceps",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 61,
+        "nombre": "Curl en polea baja",
+        "grupo_muscular": "Bíceps",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 62,
+        "nombre": "Curl 21s",
+        "grupo_muscular": "Bíceps",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 63,
+        "nombre": "Press francés con barra",
+        "grupo_muscular": "Tríceps",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 64,
+        "nombre": "Extensiones de tríceps con mancuerna",
+        "grupo_muscular": "Tríceps",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 65,
+        "nombre": "Extensiones en polea alta",
+        "grupo_muscular": "Tríceps",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 66,
+        "nombre": "Patada de tríceps",
+        "grupo_muscular": "Tríceps",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 67,
+        "nombre": "Extensiones overhead con cuerda",
+        "grupo_muscular": "Tríceps",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 68,
+        "nombre": "Press cerrado en máquina",
+        "grupo_muscular": "Tríceps",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 69,
+        "nombre": "Curl inverso",
+        "grupo_muscular": "Antebrazos, Braquial",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 70,
+        "nombre": "Curl araña",
+        "grupo_muscular": "Bíceps",
+        "nivel": "Avanzado"
+      }
+    ],
+    "piernas": [
+      {
+        "id": 71,
+        "nombre": "Sentadilla con barra",
+        "grupo_muscular": "Piernas",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 72,
+        "nombre": "Sentadilla frontal",
+        "grupo_muscular": "Cuádriceps",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 73,
+        "nombre": "Sentadilla búlgara con mancuernas",
+        "grupo_muscular": "Piernas",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 74,
+        "nombre": "Prensa de piernas",
+        "grupo_muscular": "Piernas",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 75,
+        "nombre": "Hack squat",
+        "grupo_muscular": "Cuádriceps",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 76,
+        "nombre": "Extensiones de cuádriceps",
+        "grupo_muscular": "Cuádriceps",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 77,
+        "nombre": "Curl femoral acostado",
+        "grupo_muscular": "Isquiotibiales",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 78,
+        "nombre": "Curl femoral sentado",
+        "grupo_muscular": "Isquiotibiales",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 79,
+        "nombre": "Zancadas con barra",
+        "grupo_muscular": "Piernas",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 80,
+        "nombre": "Zancadas caminando con mancuernas",
+        "grupo_muscular": "Piernas",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 81,
+        "nombre": "Step ups con mancuernas",
+        "grupo_muscular": "Piernas, Glúteos",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 82,
+        "nombre": "Hip thrust con barra",
+        "grupo_muscular": "Glúteos",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 83,
+        "nombre": "Peso muerto piernas rígidas",
+        "grupo_muscular": "Isquiotibiales, Glúteos",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 84,
+        "nombre": "Sentadilla goblet",
+        "grupo_muscular": "Piernas",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 85,
+        "nombre": "Elevaciones de gemelos de pie",
+        "grupo_muscular": "Pantorrillas",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 86,
+        "nombre": "Elevaciones de gemelos sentado",
+        "grupo_muscular": "Pantorrillas (sóleo)",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 87,
+        "nombre": "Abductores en máquina",
+        "grupo_muscular": "Glúteos, Abductores",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 88,
+        "nombre": "Aductores en máquina",
+        "grupo_muscular": "Aductores",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 89,
+        "nombre": "Sissy squat con peso",
+        "grupo_muscular": "Cuádriceps",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 90,
+        "nombre": "Sentadilla Zercher",
+        "grupo_muscular": "Piernas, Core",
+        "nivel": "Avanzado"
+      }
+    ],
+    "core_y_abdominales": [
+      {
+        "id": 91,
+        "nombre": "Crunches con polea",
+        "grupo_muscular": "Abdominales",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 92,
+        "nombre": "Elevaciones de piernas con mancuerna",
+        "grupo_muscular": "Abdominales inferiores",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 93,
+        "nombre": "Ab wheel (rueda abdominal)",
+        "grupo_muscular": "Core",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 94,
+        "nombre": "Russian twist con disco",
+        "grupo_muscular": "Oblicuos",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 95,
+        "nombre": "Wood chop en polea",
+        "grupo_muscular": "Oblicuos, Core",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 96,
+        "nombre": "Pallof press",
+        "grupo_muscular": "Core, Estabilidad",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 97,
+        "nombre": "Cable crunch",
+        "grupo_muscular": "Abdominales",
+        "nivel": "Intermedio"
+      },
+      {
+        "id": 98,
+        "nombre": "Plancha con peso en espalda",
+        "grupo_muscular": "Core",
+        "nivel": "Avanzado"
+      },
+      {
+        "id": 99,
+        "nombre": "Flexiones laterales con mancuerna",
+        "grupo_muscular": "Oblicuos",
+        "nivel": "Principiante"
+      },
+      {
+        "id": 100,
+        "nombre": "Landmine rotation",
+        "grupo_muscular": "Core, Oblicuos",
+        "nivel": "Intermedio"
+      }
+    ],
+    "recomendaciones": {
+      "calentamiento": "5-10 minutos de cardio ligero + movilidad articular",
+      "tecnica": "Prioriza la técnica correcta y el rango de movimiento completo",
+      "descanso": "48-72 horas entre entrenamientos del mismo grupo muscular",
+      "progresion": "Aumenta el peso gradualmente cuando puedas completar todas las series con buena forma",
+      "estiramiento": "Dedica 10-15 minutos a estirar después del entrenamiento",
+      "respiracion": "Exhala en la fase concéntrica (esfuerzo) e inhala en la excéntrica",
+      "series_repeticiones": {
+        "fuerza": "3-6 repeticiones, 3-5 series",
+        "hipertrofia": "8-12 repeticiones, 3-4 series",
+        "resistencia": "15+ repeticiones, 2-3 series"
+      }
+    }
+  }
+}

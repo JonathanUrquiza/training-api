@@ -1,0 +1,796 @@
+{
+    "ejercicios_cardio_quema_grasa": {
+      "hiit_alta_intensidad": [
+        {
+          "id": 1,
+          "nombre": "Burpees",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-15"
+        },
+        {
+          "id": 2,
+          "nombre": "Mountain climbers",
+          "grupo_muscular": "Core, Cardio",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "8-12"
+        },
+        {
+          "id": 3,
+          "nombre": "Jump squats (Sentadillas con salto)",
+          "grupo_muscular": "Piernas",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-14"
+        },
+        {
+          "id": 4,
+          "nombre": "High knees (Rodillas altas)",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "8-12"
+        },
+        {
+          "id": 5,
+          "nombre": "Jumping jacks (Saltos de tijera)",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "8-11"
+        },
+        {
+          "id": 6,
+          "nombre": "Box jumps (Saltos a cajón)",
+          "grupo_muscular": "Piernas, Explosividad",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-15"
+        },
+        {
+          "id": 7,
+          "nombre": "Sprint intervals (Intervalos de sprint)",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "12-18"
+        },
+        {
+          "id": 8,
+          "nombre": "Tuck jumps (Saltos con rodillas al pecho)",
+          "grupo_muscular": "Piernas, Core",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "12-16"
+        },
+        {
+          "id": 9,
+          "nombre": "Star jumps (Saltos en estrella)",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "9-13"
+        },
+        {
+          "id": 10,
+          "nombre": "180° jump squats (Sentadillas con giro)",
+          "grupo_muscular": "Piernas, Core",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "11-15"
+        },
+        {
+          "id": 11,
+          "nombre": "Plank jacks",
+          "grupo_muscular": "Core, Cardio",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "8-11"
+        },
+        {
+          "id": 12,
+          "nombre": "Burpee box jumps",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "13-18"
+        },
+        {
+          "id": 13,
+          "nombre": "Skater jumps (Saltos laterales)",
+          "grupo_muscular": "Piernas, Balance",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "9-13"
+        },
+        {
+          "id": 14,
+          "nombre": "Broad jumps (Saltos de longitud)",
+          "grupo_muscular": "Piernas",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-14"
+        },
+        {
+          "id": 15,
+          "nombre": "Speed skaters alternos",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "9-12"
+        }
+      ],
+      "carrera_running": [
+        {
+          "id": 16,
+          "nombre": "Carrera continua moderada",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "10-13"
+        },
+        {
+          "id": 17,
+          "nombre": "Carrera en cinta (treadmill)",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "9-12"
+        },
+        {
+          "id": 18,
+          "nombre": "Carrera con inclinación",
+          "grupo_muscular": "Piernas, Glúteos",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "11-15"
+        },
+        {
+          "id": 19,
+          "nombre": "Fartlek (juego de velocidades)",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "11-14"
+        },
+        {
+          "id": 20,
+          "nombre": "Trail running (carrera en montaña)",
+          "grupo_muscular": "Piernas, Core",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "12-16"
+        },
+        {
+          "id": 21,
+          "nombre": "Sprints en escaleras",
+          "grupo_muscular": "Piernas",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "13-18"
+        },
+        {
+          "id": 22,
+          "nombre": "Carrera con cambios de ritmo",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-14"
+        },
+        {
+          "id": 23,
+          "nombre": "Carrera en arena",
+          "grupo_muscular": "Piernas",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "12-16"
+        },
+        {
+          "id": 24,
+          "nombre": "Shuttle runs (carreras de ida y vuelta)",
+          "grupo_muscular": "Piernas, Agilidad",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "11-15"
+        },
+        {
+          "id": 25,
+          "nombre": "Jogging suave (recuperación activa)",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "6-9"
+        }
+      ],
+      "ciclismo_spinning": [
+        {
+          "id": 26,
+          "nombre": "Bicicleta estática moderada",
+          "grupo_muscular": "Piernas",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "7-10"
+        },
+        {
+          "id": 27,
+          "nombre": "Spinning intenso",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-15"
+        },
+        {
+          "id": 28,
+          "nombre": "Ciclismo en ruta",
+          "grupo_muscular": "Piernas",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "8-12"
+        },
+        {
+          "id": 29,
+          "nombre": "Ciclismo de montaña",
+          "grupo_muscular": "Piernas, Core",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "10-14"
+        },
+        {
+          "id": 30,
+          "nombre": "Intervalos en bicicleta",
+          "grupo_muscular": "Piernas",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "11-15"
+        },
+        {
+          "id": 31,
+          "nombre": "Assault bike (máxima intensidad)",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "15-20"
+        },
+        {
+          "id": 32,
+          "nombre": "Bicicleta reclinada",
+          "grupo_muscular": "Piernas",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "6-9"
+        },
+        {
+          "id": 33,
+          "nombre": "Tabata en bicicleta",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "12-16"
+        },
+        {
+          "id": 34,
+          "nombre": "Ciclismo con sprints",
+          "grupo_muscular": "Piernas",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "11-15"
+        },
+        {
+          "id": 35,
+          "nombre": "Air bike EMOM",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "13-18"
+        }
+      ],
+      "natacion_agua": [
+        {
+          "id": 36,
+          "nombre": "Natación estilo libre continuo",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-13"
+        },
+        {
+          "id": 37,
+          "nombre": "Natación intervalos intensos",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "12-16"
+        },
+        {
+          "id": 38,
+          "nombre": "Aqua aerobics (aeróbicos en agua)",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "6-9"
+        },
+        {
+          "id": 39,
+          "nombre": "Natación estilo mariposa",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "13-18"
+        },
+        {
+          "id": 40,
+          "nombre": "Natación estilo pecho",
+          "grupo_muscular": "Pecho, Piernas",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "9-12"
+        },
+        {
+          "id": 41,
+          "nombre": "Natación estilo espalda",
+          "grupo_muscular": "Espalda, Core",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "8-11"
+        },
+        {
+          "id": 42,
+          "nombre": "Treading water (pedaleo en agua profunda)",
+          "grupo_muscular": "Piernas, Core",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "7-10"
+        },
+        {
+          "id": 43,
+          "nombre": "Sprints de natación",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "14-18"
+        },
+        {
+          "id": 44,
+          "nombre": "Water jogging (correr en agua)",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "8-11"
+        },
+        {
+          "id": 45,
+          "nombre": "Aqua cycling (bicicleta en agua)",
+          "grupo_muscular": "Piernas",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "9-12"
+        }
+      ],
+      "maquinas_cardio": [
+        {
+          "id": 46,
+          "nombre": "Elíptica moderada",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "8-11"
+        },
+        {
+          "id": 47,
+          "nombre": "Elíptica alta intensidad",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-14"
+        },
+        {
+          "id": 48,
+          "nombre": "Stepper (escaladora)",
+          "grupo_muscular": "Piernas, Glúteos",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "9-13"
+        },
+        {
+          "id": 49,
+          "nombre": "Stairmaster (escalera infinita)",
+          "grupo_muscular": "Piernas, Glúteos",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-15"
+        },
+        {
+          "id": 50,
+          "nombre": "Remo ergómetro (rowing machine)",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-14"
+        },
+        {
+          "id": 51,
+          "nombre": "Remo intervalos 500m",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "12-16"
+        },
+        {
+          "id": 52,
+          "nombre": "SkiErg (máquina de esquí)",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "11-15"
+        },
+        {
+          "id": 53,
+          "nombre": "VersaClimber",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "13-18"
+        },
+        {
+          "id": 54,
+          "nombre": "Arc trainer",
+          "grupo_muscular": "Piernas, Glúteos",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "9-13"
+        },
+        {
+          "id": 55,
+          "nombre": "Jacob's Ladder",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "12-17"
+        }
+      ],
+      "saltos_pliometricos": [
+        {
+          "id": 56,
+          "nombre": "Saltos con cuerda (comba)",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "10-15"
+        },
+        {
+          "id": 57,
+          "nombre": "Saltos con cuerda dobles",
+          "grupo_muscular": "Piernas, Coordinación",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "13-18"
+        },
+        {
+          "id": 58,
+          "nombre": "Saltos alternando piernas",
+          "grupo_muscular": "Piernas",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "8-12"
+        },
+        {
+          "id": 59,
+          "nombre": "Saltos en una pierna",
+          "grupo_muscular": "Piernas, Balance",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "9-13"
+        },
+        {
+          "id": 60,
+          "nombre": "Lateral bounds (saltos laterales explosivos)",
+          "grupo_muscular": "Piernas, Glúteos",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-14"
+        },
+        {
+          "id": 61,
+          "nombre": "Depth jumps (saltos de profundidad)",
+          "grupo_muscular": "Piernas, Explosividad",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "11-15"
+        },
+        {
+          "id": 62,
+          "nombre": "Pogos (saltos continuos en el lugar)",
+          "grupo_muscular": "Pantorrillas, Piernas",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "8-12"
+        },
+        {
+          "id": 63,
+          "nombre": "Box jump overs (saltos sobre cajón)",
+          "grupo_muscular": "Piernas",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "11-15"
+        },
+        {
+          "id": 64,
+          "nombre": "Split jumps (saltos en tijera)",
+          "grupo_muscular": "Piernas",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-14"
+        },
+        {
+          "id": 65,
+          "nombre": "Burpee broad jumps",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "13-17"
+        }
+      ],
+      "crossfit_funcional": [
+        {
+          "id": 66,
+          "nombre": "Wall balls",
+          "grupo_muscular": "Piernas, Hombros",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-14"
+        },
+        {
+          "id": 67,
+          "nombre": "Thrusters (sentadilla frontal + press)",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "11-15"
+        },
+        {
+          "id": 68,
+          "nombre": "Kettlebell swings",
+          "grupo_muscular": "Cadena posterior",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-14"
+        },
+        {
+          "id": 69,
+          "nombre": "Kettlebell snatches",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "12-16"
+        },
+        {
+          "id": 70,
+          "nombre": "Devil press (mancuernas)",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "13-18"
+        },
+        {
+          "id": 71,
+          "nombre": "Man makers",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "12-17"
+        },
+        {
+          "id": 72,
+          "nombre": "Bear crawls",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "9-13"
+        },
+        {
+          "id": 73,
+          "nombre": "Crab walks",
+          "grupo_muscular": "Hombros, Core, Piernas",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "8-12"
+        },
+        {
+          "id": 74,
+          "nombre": "Battle ropes (cuerdas ondulantes)",
+          "grupo_muscular": "Brazos, Core, Cardio",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-15"
+        },
+        {
+          "id": 75,
+          "nombre": "Sled push (trineo empujado)",
+          "grupo_muscular": "Piernas, Core",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "12-16"
+        }
+      ],
+      "baile_deportes": [
+        {
+          "id": 76,
+          "nombre": "Zumba",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "8-12"
+        },
+        {
+          "id": 77,
+          "nombre": "Dance fitness (baile aeróbico)",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "7-11"
+        },
+        {
+          "id": 78,
+          "nombre": "Hip hop dance",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "8-12"
+        },
+        {
+          "id": 79,
+          "nombre": "Kickboxing",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-15"
+        },
+        {
+          "id": 80,
+          "nombre": "Shadow boxing (boxeo al aire)",
+          "grupo_muscular": "Brazos, Core, Cardio",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "8-12"
+        },
+        {
+          "id": 81,
+          "nombre": "Muay Thai training",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "11-15"
+        },
+        {
+          "id": 82,
+          "nombre": "MMA conditioning",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "12-16"
+        },
+        {
+          "id": 83,
+          "nombre": "Basketball (partido continuo)",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "9-13"
+        },
+        {
+          "id": 84,
+          "nombre": "Soccer/Fútbol (partido)",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "9-13"
+        },
+        {
+          "id": 85,
+          "nombre": "Tennis (partido intenso)",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "8-12"
+        }
+      ],
+      "circuitos_metabolicos": [
+        {
+          "id": 86,
+          "nombre": "Tabata protocol (20s on/10s off x 8)",
+          "grupo_muscular": "Variable",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "12-18"
+        },
+        {
+          "id": 87,
+          "nombre": "EMOM burpees (cada minuto)",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-14"
+        },
+        {
+          "id": 88,
+          "nombre": "AMRAP 20 min (tantas rondas como sea posible)",
+          "grupo_muscular": "Variable",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "10-15"
+        },
+        {
+          "id": 89,
+          "nombre": "21-15-9 (formato CrossFit)",
+          "grupo_muscular": "Variable",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "11-15"
+        },
+        {
+          "id": 90,
+          "nombre": "Chipper workout (lista de ejercicios)",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "10-14"
+        },
+        {
+          "id": 91,
+          "nombre": "Circuito 10 estaciones x 1min",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "9-13"
+        },
+        {
+          "id": 92,
+          "nombre": "Pyramid workout (1-10-1)",
+          "grupo_muscular": "Variable",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "9-13"
+        },
+        {
+          "id": 93,
+          "nombre": "Death by burpees (incremento cada minuto)",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "12-17"
+        },
+        {
+          "id": 94,
+          "nombre": "Complex con barra (5 ejercicios seguidos)",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Avanzado",
+          "calorias_aprox_minuto": "11-15"
+        },
+        {
+          "id": 95,
+          "nombre": "Every 2 minutes x 10 rounds",
+          "grupo_muscular": "Variable",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "9-13"
+        }
+      ],
+      "bajo_impacto_recuperacion": [
+        {
+          "id": 96,
+          "nombre": "Caminata rápida",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "4-6"
+        },
+        {
+          "id": 97,
+          "nombre": "Caminata en inclinación (cinta 10-15%)",
+          "grupo_muscular": "Piernas, Glúteos",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "6-9"
+        },
+        {
+          "id": 98,
+          "nombre": "Yoga flow dinámico (Vinyasa)",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "4-7"
+        },
+        {
+          "id": 99,
+          "nombre": "Power yoga",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "calorias_aprox_minuto": "6-9"
+        },
+        {
+          "id": 100,
+          "nombre": "Pilates mat work",
+          "grupo_muscular": "Core, Estabilidad",
+          "nivel": "Principiante",
+          "calorias_aprox_minuto": "3-6"
+        }
+      ],
+      "recomendaciones_quema_grasa": {
+        "frecuencia_semanal": {
+          "principiante": "3-4 sesiones de 20-30 minutos",
+          "intermedio": "4-5 sesiones de 30-45 minutos",
+          "avanzado": "5-6 sesiones de 45-60 minutos"
+        },
+        "tipos_entrenamiento": {
+          "hiit": "2-3 veces por semana (máxima quema calórica)",
+          "liss": "2-3 veces por semana (cardio de baja intensidad continuo)",
+          "hiit_liss_combinado": "Alternar para mejor recuperación y resultados"
+        },
+        "zonas_frecuencia_cardiaca": {
+          "quema_grasa": "60-70% de FC máxima (220 - edad)",
+          "cardio_moderado": "70-80% de FC máxima",
+          "alta_intensidad": "80-90% de FC máxima",
+          "maximo_esfuerzo": "90-100% de FC máxima"
+        },
+        "duracion_optima": {
+          "hiit": "15-30 minutos (sin contar calentamiento)",
+          "cardio_moderado": "30-45 minutos",
+          "cardio_bajo_impacto": "45-60 minutos"
+        },
+        "nutricion_complementaria": {
+          "deficit_calorico": "Necesario para perder grasa (300-500 cal/día)",
+          "proteina": "1.6-2.2g por kg de peso corporal",
+          "hidratacion": "3-4 litros de agua diarios",
+          "timing": "Cardio en ayunas puede aumentar oxidación de grasa",
+          "post_cardio": "Consumir proteína y carbohidratos dentro de 1-2 horas"
+        },
+        "tips_maxima_efectividad": {
+          "variedad": "Cambiar ejercicios cada 4-6 semanas para evitar adaptación",
+          "progresion": "Aumentar intensidad, duración o frecuencia gradualmente",
+          "recuperacion": "Descansar 48h entre sesiones HIIT intensas",
+          "monitor": "Usar monitor de frecuencia cardíaca para optimizar",
+          "calentamiento": "5-10 minutos obligatorios antes de cardio intenso",
+          "enfriamiento": "5-10 minutos de baja intensidad al finalizar",
+          "consistencia": "La regularidad es más importante que la intensidad ocasional"
+        },
+        "errores_comunes": {
+          "error_1": "Solo hacer cardio sin fuerza (pérdida de músculo)",
+          "error_2": "Demasiado cardio (overtraining, cortisol alto)",
+          "error_3": "Misma rutina siempre (adaptación, menos quema)",
+          "error_4": "No comer suficiente proteína",
+          "error_5": "Ignorar señales de sobreentrenamiento"
+        },
+        "mejor_momento": {
+          "mañana_ayunas": "Mayor oxidación de grasa, pero menor intensidad posible",
+          "post_pesas": "Quema grasa pero puede afectar recuperación muscular",
+          "sesion_separada": "Ideal si el objetivo es máxima hipertrofia",
+          "cualquier_momento": "Lo más importante es la consistencia"
+        }
+      },
+      "programas_ejemplo": {
+        "principiante_3_dias": {
+          "dia_1": "30 min caminata rápida inclinación",
+          "dia_2": "20 min HIIT (30s trabajo/30s descanso) - jumping jacks, mountain climbers, squats",
+          "dia_3": "30 min bicicleta moderada"
+        },
+        "intermedio_4_dias": {
+          "dia_1": "25 min HIIT - burpees, box jumps, high knees, skater jumps",
+          "dia_2": "40 min carrera moderada",
+          "dia_3": "30 min remo + battle ropes (circuito)",
+          "dia_4": "35 min spinning alta intensidad"
+        },
+        "avanzado_5_dias": {
+          "dia_1": "30 min Tabata - 8 rondas diferentes ejercicios",
+          "dia_2": "45 min trail running",
+          "dia_3": "AMRAP 30min - thrusters, burpees, wall balls, rowing",
+          "dia_4": "40 min HIIT assault bike (20s max/40s recuperación)",
+          "dia_5": "60 min cardio moderado mixto (elíptica + escaleras)"
+        }
+      }
+    }
+  }

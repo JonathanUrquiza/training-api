@@ -87,7 +87,8 @@ app.use(errorHandler);
 
 // Load exercise data
 async function loadExerciseData() {
-  const dataPath = path.join(__dirname, '../../datos');
+  // Use datos folder inside backend for Heroku deployment
+  const dataPath = path.join(__dirname, '../datos');
   const exerciseData = {};
 
   const files = {
@@ -105,15 +106,20 @@ async function loadExerciseData() {
     try {
       if (fs.existsSync(filePath)) {
         const data = JSON.parse(fs.readFileSync(filePath, 'utf8'));
-        // Extract exercises from categories
-        if (data.categorias) {
-          exerciseData[key] = Object.values(data.categorias).flat();
+        // Extract exercises from the root object (which has different names per file)
+        // Each file has a structure like: { "ejercicios_*": { "subcategory1": [...], "subcategory2": [...] } }
+        const rootKey = Object.keys(data)[0];
+        if (rootKey && typeof data[rootKey] === 'object') {
+          // Flatten all subcategories into a single array
+          exerciseData[key] = Object.values(data[rootKey]).flat();
+        } else if (Array.isArray(data)) {
+          exerciseData[key] = data;
         } else {
-          exerciseData[key] = Array.isArray(data) ? data : [];
+          exerciseData[key] = [];
         }
         console.log(`✅ Loaded ${exerciseData[key].length} exercises from ${filename}`);
       } else {
-        console.log(`⚠️ File not found: ${filename}`);
+        console.log(`⚠️ File not found: ${filename} (path: ${filePath})`);
         exerciseData[key] = [];
       }
     } catch (error) {

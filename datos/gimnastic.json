@@ -1,0 +1,824 @@
+{
+    "ejercicios_entrada_en_calor": {
+      "movilidad_cuello_hombros": [
+        {
+          "id": 1,
+          "nombre": "Rotaciones de cuello lentas",
+          "grupo_muscular": "Cuello",
+          "nivel": "Principiante",
+          "duracion_recomendada": "30-60 segundos"
+        },
+        {
+          "id": 2,
+          "nombre": "Inclinaciones laterales de cuello",
+          "grupo_muscular": "Cuello, Traps superiores",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 repeticiones cada lado"
+        },
+        {
+          "id": 3,
+          "nombre": "Círculos de hombros hacia adelante",
+          "grupo_muscular": "Hombros",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-15 repeticiones"
+        },
+        {
+          "id": 4,
+          "nombre": "Círculos de hombros hacia atrás",
+          "grupo_muscular": "Hombros",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-15 repeticiones"
+        },
+        {
+          "id": 5,
+          "nombre": "Elevación y descenso de hombros (shrugs dinámicos)",
+          "grupo_muscular": "Traps",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-15 repeticiones"
+        },
+        {
+          "id": 6,
+          "nombre": "Círculos de brazos pequeños",
+          "grupo_muscular": "Hombros, Manguito rotador",
+          "nivel": "Principiante",
+          "duracion_recomendada": "15-20 repeticiones"
+        },
+        {
+          "id": 7,
+          "nombre": "Círculos de brazos grandes",
+          "grupo_muscular": "Hombros",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-15 repeticiones"
+        },
+        {
+          "id": 8,
+          "nombre": "Arm swings cruzados",
+          "grupo_muscular": "Hombros, Pecho",
+          "nivel": "Principiante",
+          "duracion_recomendada": "15-20 repeticiones"
+        },
+        {
+          "id": 9,
+          "nombre": "Dislocaciones de hombro con banda",
+          "grupo_muscular": "Hombros, Movilidad",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "10-12 repeticiones"
+        },
+        {
+          "id": 10,
+          "nombre": "Rotaciones internas/externas de hombro",
+          "grupo_muscular": "Manguito rotador",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10 repeticiones cada lado"
+        }
+      ],
+      "movilidad_brazos_munecas": [
+        {
+          "id": 11,
+          "nombre": "Círculos de muñecas",
+          "grupo_muscular": "Muñecas, Antebrazos",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10 círculos cada dirección"
+        },
+        {
+          "id": 12,
+          "nombre": "Flexión y extensión de muñecas",
+          "grupo_muscular": "Muñecas",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-15 repeticiones"
+        },
+        {
+          "id": 13,
+          "nombre": "Círculos de codos",
+          "grupo_muscular": "Codos, Bíceps, Tríceps",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10 repeticiones"
+        },
+        {
+          "id": 14,
+          "nombre": "Apertura y cierre de dedos (fingers)",
+          "grupo_muscular": "Dedos, Antebrazos",
+          "nivel": "Principiante",
+          "duracion_recomendada": "15-20 repeticiones"
+        },
+        {
+          "id": 15,
+          "nombre": "Prayer stretch dinámico",
+          "grupo_muscular": "Antebrazos, Muñecas",
+          "nivel": "Principiante",
+          "duracion_recomendada": "30-45 segundos"
+        },
+        {
+          "id": 16,
+          "nombre": "Sacudidas de brazos (arm shakes)",
+          "grupo_muscular": "Brazos completos, Relajación",
+          "nivel": "Principiante",
+          "duracion_recomendada": "20-30 segundos"
+        },
+        {
+          "id": 17,
+          "nombre": "Flexiones de tríceps contra pared",
+          "grupo_muscular": "Tríceps, Movilidad de hombro",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 repeticiones"
+        },
+        {
+          "id": 18,
+          "nombre": "Estiramiento de bíceps dinámico",
+          "grupo_muscular": "Bíceps",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 repeticiones cada brazo"
+        }
+      ],
+      "movilidad_columna_torso": [
+        {
+          "id": 19,
+          "nombre": "Rotaciones de tronco de pie",
+          "grupo_muscular": "Oblicuos, Core",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-15 repeticiones cada lado"
+        },
+        {
+          "id": 20,
+          "nombre": "Cat-Cow (gato-vaca)",
+          "grupo_muscular": "Columna vertebral",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-12 repeticiones"
+        },
+        {
+          "id": 21,
+          "nombre": "Rotaciones de columna en cuadrupedia",
+          "grupo_muscular": "Columna torácica",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 repeticiones cada lado"
+        },
+        {
+          "id": 22,
+          "nombre": "Thread the needle (enhebrar la aguja)",
+          "grupo_muscular": "Columna torácica, Hombros",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 repeticiones cada lado"
+        },
+        {
+          "id": 23,
+          "nombre": "Flexiones laterales de tronco",
+          "grupo_muscular": "Oblicuos",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10 repeticiones cada lado"
+        },
+        {
+          "id": 24,
+          "nombre": "Extensiones de espalda (superman dinámico)",
+          "grupo_muscular": "Espalda baja, Glúteos",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-12 repeticiones"
+        },
+        {
+          "id": 25,
+          "nombre": "Segmentaciones de columna (spinal waves)",
+          "grupo_muscular": "Columna completa",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "6-8 repeticiones"
+        },
+        {
+          "id": 26,
+          "nombre": "Giros de tronco sentado",
+          "grupo_muscular": "Columna torácica, Oblicuos",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10 repeticiones cada lado"
+        },
+        {
+          "id": 27,
+          "nombre": "Rocking child's pose (balanceo en postura del niño)",
+          "grupo_muscular": "Espalda baja, Hombros",
+          "nivel": "Principiante",
+          "duracion_recomendada": "30-45 segundos"
+        },
+        {
+          "id": 28,
+          "nombre": "Rotaciones de cadera en plancha",
+          "grupo_muscular": "Core, Oblicuos",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "8-10 repeticiones cada lado"
+        }
+      ],
+      "movilidad_cadera": [
+        {
+          "id": 29,
+          "nombre": "Círculos de cadera",
+          "grupo_muscular": "Cadera, Core",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10 círculos cada dirección"
+        },
+        {
+          "id": 30,
+          "nombre": "Leg swings frontales",
+          "grupo_muscular": "Hip flexors, Isquiotibiales",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-15 repeticiones cada pierna"
+        },
+        {
+          "id": 31,
+          "nombre": "Leg swings laterales",
+          "grupo_muscular": "Abductores, Aductores",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-15 repeticiones cada pierna"
+        },
+        {
+          "id": 32,
+          "nombre": "Hip circles (círculos de cadera de rodillas)",
+          "grupo_muscular": "Cadera",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 círculos cada dirección"
+        },
+        {
+          "id": 33,
+          "nombre": "90/90 hip switches",
+          "grupo_muscular": "Cadera, Rotación interna/externa",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "8-10 repeticiones"
+        },
+        {
+          "id": 34,
+          "nombre": "Fire hydrants (hidrantes)",
+          "grupo_muscular": "Glúteos, Abductores",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-12 repeticiones cada lado"
+        },
+        {
+          "id": 35,
+          "nombre": "Donkey kicks",
+          "grupo_muscular": "Glúteos",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-12 repeticiones cada lado"
+        },
+        {
+          "id": 36,
+          "nombre": "Hip flexor marches (marcha de hip flexors)",
+          "grupo_muscular": "Hip flexors",
+          "nivel": "Principiante",
+          "duracion_recomendada": "15-20 repeticiones alternas"
+        },
+        {
+          "id": 37,
+          "nombre": "Cossack squats (sentadillas cosacas)",
+          "grupo_muscular": "Aductores, Cadera",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "8-10 repeticiones cada lado"
+        },
+        {
+          "id": 38,
+          "nombre": "Deep squat hold con rotaciones",
+          "grupo_muscular": "Cadera, Movilidad",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "30-45 segundos"
+        },
+        {
+          "id": 39,
+          "nombre": "Frog rocks (balanceo de rana)",
+          "grupo_muscular": "Aductores, Cadera",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-15 repeticiones"
+        },
+        {
+          "id": 40,
+          "nombre": "Pigeon pose dinámico",
+          "grupo_muscular": "Glúteos, Cadera externa",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "6-8 repeticiones cada lado"
+        }
+      ],
+      "movilidad_piernas_rodillas": [
+        {
+          "id": 41,
+          "nombre": "Círculos de rodillas",
+          "grupo_muscular": "Rodillas",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10 círculos cada dirección"
+        },
+        {
+          "id": 42,
+          "nombre": "Sentadillas bodyweight lentas",
+          "grupo_muscular": "Piernas completas",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-12 repeticiones"
+        },
+        {
+          "id": 43,
+          "nombre": "Sentadillas con pausa abajo",
+          "grupo_muscular": "Piernas, Movilidad",
+          "nivel": "Principiante",
+          "duracion_recomendada": "5-8 repeticiones (3 seg pausa)"
+        },
+        {
+          "id": 44,
+          "nombre": "Zancadas alternas dinámicas",
+          "grupo_muscular": "Piernas",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-12 repeticiones cada pierna"
+        },
+        {
+          "id": 45,
+          "nombre": "Zancadas caminando con rotación",
+          "grupo_muscular": "Piernas, Core",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "8-10 repeticiones cada pierna"
+        },
+        {
+          "id": 46,
+          "nombre": "Leg cradles (cuna de pierna)",
+          "grupo_muscular": "Glúteos, Cadera",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "8-10 repeticiones cada pierna"
+        },
+        {
+          "id": 47,
+          "nombre": "Toy soldiers (soldaditos)",
+          "grupo_muscular": "Isquiotibiales",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-12 repeticiones cada pierna"
+        },
+        {
+          "id": 48,
+          "nombre": "Quad pulls (tirones de cuádriceps)",
+          "grupo_muscular": "Cuádriceps",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 repeticiones cada pierna"
+        },
+        {
+          "id": 49,
+          "nombre": "Frankenstein walks",
+          "grupo_muscular": "Isquiotibiales",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-12 pasos"
+        },
+        {
+          "id": 50,
+          "nombre": "A-skips",
+          "grupo_muscular": "Hip flexors, Coordinación",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "15-20 metros"
+        }
+      ],
+      "movilidad_tobillos_pies": [
+        {
+          "id": 51,
+          "nombre": "Círculos de tobillos",
+          "grupo_muscular": "Tobillos",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10 círculos cada dirección"
+        },
+        {
+          "id": 52,
+          "nombre": "Flexión dorsal de tobillo contra pared",
+          "grupo_muscular": "Tobillos",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10 repeticiones cada pie"
+        },
+        {
+          "id": 53,
+          "nombre": "Elevaciones de talones (calf raises)",
+          "grupo_muscular": "Pantorrillas",
+          "nivel": "Principiante",
+          "duracion_recomendada": "15-20 repeticiones"
+        },
+        {
+          "id": 54,
+          "nombre": "Elevaciones de dedos (toe raises)",
+          "grupo_muscular": "Tibiales anteriores",
+          "nivel": "Principiante",
+          "duracion_recomendada": "15-20 repeticiones"
+        },
+        {
+          "id": 55,
+          "nombre": "Ankle rocks (balanceo de tobillos)",
+          "grupo_muscular": "Tobillos, Movilidad",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-12 repeticiones cada pie"
+        },
+        {
+          "id": 56,
+          "nombre": "Caminar en puntas de pie",
+          "grupo_muscular": "Pantorrillas",
+          "nivel": "Principiante",
+          "duracion_recomendada": "15-20 pasos"
+        },
+        {
+          "id": 57,
+          "nombre": "Caminar en talones",
+          "grupo_muscular": "Tibiales",
+          "nivel": "Principiante",
+          "duracion_recomendada": "15-20 pasos"
+        },
+        {
+          "id": 58,
+          "nombre": "Toe curls (flexión de dedos del pie)",
+          "grupo_muscular": "Pies, Arco plantar",
+          "nivel": "Principiante",
+          "duracion_recomendada": "15-20 repeticiones"
+        },
+        {
+          "id": 59,
+          "nombre": "Inversion/eversion de tobillo",
+          "grupo_muscular": "Tobillos, Estabilizadores",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10 repeticiones cada dirección"
+        },
+        {
+          "id": 60,
+          "nombre": "Escritura del alfabeto con el pie",
+          "grupo_muscular": "Tobillos, Movilidad completa",
+          "nivel": "Principiante",
+          "duracion_recomendada": "A-Z cada pie"
+        }
+      ],
+      "activacion_cardio_ligero": [
+        {
+          "id": 61,
+          "nombre": "Marcha en el lugar",
+          "grupo_muscular": "Cardio ligero",
+          "nivel": "Principiante",
+          "duracion_recomendada": "1-2 minutos"
+        },
+        {
+          "id": 62,
+          "nombre": "Jumping jacks suaves",
+          "grupo_muscular": "Cuerpo completo, Cardio",
+          "nivel": "Principiante",
+          "duracion_recomendada": "30-60 segundos"
+        },
+        {
+          "id": 63,
+          "nombre": "Butt kicks (patadas a glúteos)",
+          "grupo_muscular": "Isquiotibiales, Cardio",
+          "nivel": "Principiante",
+          "duracion_recomendada": "30-60 segundos"
+        },
+        {
+          "id": 64,
+          "nombre": "High knees moderados",
+          "grupo_muscular": "Hip flexors, Cardio",
+          "nivel": "Principiante",
+          "duracion_recomendada": "30-60 segundos"
+        },
+        {
+          "id": 65,
+          "nombre": "Lateral shuffles (desplazamientos laterales)",
+          "grupo_muscular": "Piernas, Agilidad",
+          "nivel": "Principiante",
+          "duracion_recomendada": "30-45 segundos"
+        },
+        {
+          "id": 66,
+          "nombre": "Skipping (saltos alternos)",
+          "grupo_muscular": "Piernas, Coordinación",
+          "nivel": "Principiante",
+          "duracion_recomendada": "30-45 segundos"
+        },
+        {
+          "id": 67,
+          "nombre": "Inchworms (gusanitos)",
+          "grupo_muscular": "Cuerpo completo, Movilidad",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "8-10 repeticiones"
+        },
+        {
+          "id": 68,
+          "nombre": "Bear crawls lentos",
+          "grupo_muscular": "Cuerpo completo",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "15-20 pasos"
+        },
+        {
+          "id": 69,
+          "nombre": "Crab walks",
+          "grupo_muscular": "Hombros, Core, Piernas",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "10-15 pasos"
+        },
+        {
+          "id": 70,
+          "nombre": "Shadow boxing ligero",
+          "grupo_muscular": "Brazos, Cardio",
+          "nivel": "Principiante",
+          "duracion_recomendada": "1-2 minutos"
+        }
+      ],
+      "activacion_muscular_especifica": [
+        {
+          "id": 71,
+          "nombre": "Glute bridges (puente de glúteos)",
+          "grupo_muscular": "Glúteos",
+          "nivel": "Principiante",
+          "duracion_recomendada": "12-15 repeticiones"
+        },
+        {
+          "id": 72,
+          "nombre": "Clamshells (almejas)",
+          "grupo_muscular": "Glúteo medio",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-12 repeticiones cada lado"
+        },
+        {
+          "id": 73,
+          "nombre": "Bird dogs",
+          "grupo_muscular": "Core, Espalda baja",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 repeticiones cada lado"
+        },
+        {
+          "id": 74,
+          "nombre": "Plank shoulder taps",
+          "grupo_muscular": "Core, Hombros",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "12-16 taps totales"
+        },
+        {
+          "id": 75,
+          "nombre": "Scapular push-ups",
+          "grupo_muscular": "Serratos, Escápulas",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-12 repeticiones"
+        },
+        {
+          "id": 76,
+          "nombre": "Band pull-aparts",
+          "grupo_muscular": "Espalda alta, Hombros posteriores",
+          "nivel": "Principiante",
+          "duracion_recomendada": "12-15 repeticiones"
+        },
+        {
+          "id": 77,
+          "nombre": "YTW raises en suelo",
+          "grupo_muscular": "Espalda alta, Hombros",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 repeticiones cada posición"
+        },
+        {
+          "id": 78,
+          "nombre": "Dead bugs",
+          "grupo_muscular": "Core, Estabilidad",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-12 repeticiones alternas"
+        },
+        {
+          "id": 79,
+          "nombre": "Lateral band walks (caminata con banda)",
+          "grupo_muscular": "Glúteos, Abductores",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10 pasos cada dirección"
+        },
+        {
+          "id": 80,
+          "nombre": "Monster walks con banda",
+          "grupo_muscular": "Glúteos, Hip flexors",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "10-12 pasos adelante/atrás"
+        }
+      ],
+      "estiramientos_dinamicos": [
+        {
+          "id": 81,
+          "nombre": "World's greatest stretch",
+          "grupo_muscular": "Cuerpo completo, Movilidad",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "5-6 repeticiones cada lado"
+        },
+        {
+          "id": 82,
+          "nombre": "Spiderman con rotación",
+          "grupo_muscular": "Cadera, Columna torácica",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "6-8 repeticiones cada lado"
+        },
+        {
+          "id": 83,
+          "nombre": "Walking hamstring sweeps",
+          "grupo_muscular": "Isquiotibiales",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 repeticiones cada lado"
+        },
+        {
+          "id": 84,
+          "nombre": "Lunge con alcance overhead",
+          "grupo_muscular": "Hip flexors, Hombros",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 repeticiones cada lado"
+        },
+        {
+          "id": 85,
+          "nombre": "Scorpion stretch dinámico",
+          "grupo_muscular": "Espalda, Glúteos, Oblicuos",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "8-10 repeticiones cada lado"
+        },
+        {
+          "id": 86,
+          "nombre": "Walking quad stretch",
+          "grupo_muscular": "Cuádriceps",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 pasos cada pierna"
+        },
+        {
+          "id": 87,
+          "nombre": "Lateral lunge con alcance",
+          "grupo_muscular": "Aductores, Oblicuos",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 repeticiones cada lado"
+        },
+        {
+          "id": 88,
+          "nombre": "Windmill toe touches",
+          "grupo_muscular": "Isquiotibiales, Oblicuos",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-12 repeticiones alternas"
+        },
+        {
+          "id": 89,
+          "nombre": "Arm circles con sentadilla",
+          "grupo_muscular": "Hombros, Piernas",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 repeticiones"
+        },
+        {
+          "id": 90,
+          "nombre": "Gate swings (columpios de puerta)",
+          "grupo_muscular": "Cadera, Rotación",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "8-10 repeticiones cada pierna"
+        }
+      ],
+      "especificos_deporte": [
+        {
+          "id": 91,
+          "nombre": "Flexiones inclinadas lentas (para entrenamiento de pecho)",
+          "grupo_muscular": "Pecho, Tríceps",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 repeticiones"
+        },
+        {
+          "id": 92,
+          "nombre": "Dominadas negativas lentas (para entrenamiento de espalda)",
+          "grupo_muscular": "Espalda",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "5-6 repeticiones"
+        },
+        {
+          "id": 93,
+          "nombre": "Sentadillas con pausa (para día de pierna)",
+          "grupo_muscular": "Piernas",
+          "nivel": "Principiante",
+          "duracion_recomendada": "8-10 repeticiones"
+        },
+        {
+          "id": 94,
+          "nombre": "Press militar con PVC (para día de hombros)",
+          "grupo_muscular": "Hombros",
+          "nivel": "Principiante",
+          "duracion_recomendada": "12-15 repeticiones"
+        },
+        {
+          "id": 95,
+          "nombre": "Muscle snatch con PVC (para levantamiento olímpico)",
+          "grupo_muscular": "Cuerpo completo, Técnica",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "10-12 repeticiones"
+        },
+        {
+          "id": 96,
+          "nombre": "Power clean con PVC (para levantamiento olímpico)",
+          "grupo_muscular": "Cuerpo completo, Técnica",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "10-12 repeticiones"
+        },
+        {
+          "id": 97,
+          "nombre": "Sprints progresivos 50% (para carrera)",
+          "grupo_muscular": "Piernas, Cardio",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "3-4 repeticiones de 20-30m"
+        },
+        {
+          "id": 98,
+          "nombre": "Saltos verticales progresivos (para deportes de salto)",
+          "grupo_muscular": "Piernas, Explosividad",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "8-10 saltos incrementando altura"
+        },
+        {
+          "id": 99,
+          "nombre": "Medicine ball slams ligeros (para entrenamiento funcional)",
+          "grupo_muscular": "Core, Potencia",
+          "nivel": "Principiante",
+          "duracion_recomendada": "10-12 repeticiones"
+        },
+        {
+          "id": 100,
+          "nombre": "Turkish get-up sin peso (para kettlebell/funcional)",
+          "grupo_muscular": "Cuerpo completo, Movilidad",
+          "nivel": "Intermedio",
+          "duracion_recomendada": "3-4 repeticiones cada lado"
+        }
+      ],
+      "estructura_calentamiento": {
+        "fase_1_cardio_general": {
+          "descripcion": "Aumentar temperatura corporal y frecuencia cardíaca",
+          "duracion": "3-5 minutos",
+          "intensidad": "50-60% FC máxima",
+          "ejemplos": "Marcha, jogging suave, bicicleta ligera, saltos suaves"
+        },
+        "fase_2_movilidad_articular": {
+          "descripcion": "Movilizar todas las articulaciones principales",
+          "duracion": "5-7 minutos",
+          "orden": "De arriba abajo: cuello → hombros → columna → cadera → rodillas → tobillos",
+          "repeticiones": "8-15 repeticiones por ejercicio"
+        },
+        "fase_3_estiramientos_dinamicos": {
+          "descripcion": "Elongar músculos con movimiento",
+          "duracion": "3-5 minutos",
+          "tipo": "Dinámicos (NO estáticos)",
+          "nota": "Enfocarse en grupos musculares que se trabajarán"
+        },
+        "fase_4_activacion_muscular": {
+          "descripcion": "Activar músculos específicos para el entrenamiento",
+          "duracion": "3-5 minutos",
+          "intensidad": "Baja, enfoque en conexión mente-músculo",
+          "ejemplos": "Glute bridges, band pull-aparts, scapular push-ups"
+        },
+        "fase_5_especifico_deporte": {
+          "descripcion": "Movimientos específicos del entrenamiento a realizar",
+          "duracion": "3-5 minutos",
+          "progresion": "Aumentar intensidad gradualmente del 30% al 70%",
+          "ejemplos": "Series ligeras del ejercicio principal con peso reducido"
+        }
+      },
+      "duracion_total_recomendada": {
+        "entrenamiento_ligero": "10-12 minutos",
+        "entrenamiento_moderado": "12-15 minutos",
+        "entrenamiento_intenso": "15-20 minutos",
+        "levantamiento_olimpico": "20-25 minutos",
+        "competencia": "25-30 minutos"
+      },
+      "principios_fundamentales": {
+        "principio_1": "Ir de general a específico",
+        "principio_2": "Aumentar intensidad progresivamente",
+        "principio_3": "Incluir movimientos en todos los planos (sagital, frontal, transversal)",
+        "principio_4": "Priorizar movilidad sobre flexibilidad en el calentamiento",
+        "principio_5": "El calentamiento NO debe causar fatiga",
+        "principio_6": "Estiramientos estáticos profundos DESPUÉS del entrenamiento, no antes",
+        "principio_7": "Adaptar duración e intensidad según temperatura ambiente",
+        "principio_8": "Mayor énfasis en articulaciones y músculos que se usarán"
+      },
+      "errores_comunes": {
+        "error_1": "Estiramientos estáticos prolongados antes del ejercicio (reduce potencia)",
+        "error_2": "Calentamiento demasiado intenso que genera fatiga",
+        "error_3": "Omitir el calentamiento completamente",
+        "error_4": "Mismo calentamiento genérico para cualquier entrenamiento",
+        "error_5": "No calentar articulaciones específicas",
+        "error_6": "Movimientos bruscos sin preparación previa",
+        "error_7": "Calentamiento demasiado corto para entrenamientos intensos"
+      },
+      "beneficios": {
+        "rendimiento": "Aumenta potencia, velocidad y fuerza hasta 20%",
+        "prevencion_lesiones": "Reduce riesgo de lesiones hasta 50%",
+        "psicologico": "Prepara mentalmente para el entrenamiento",
+        "fisiologico": "Aumenta flujo sanguíneo y temperatura muscular",
+        "neural": "Mejora comunicación neuromuscular y coordinación",
+        "hormonal": "Prepara respuesta hormonal para el ejercicio",
+        "metabolico": "Activa sistemas energéticos apropiados"
+      },
+      "adaptaciones_clima": {
+        "clima_frio": "Calentamiento más largo (20-25 min), más cardio inicial",
+        "clima_caluroso": "Calentamiento más corto (10-12 min), énfasis en movilidad",
+        "altitud": "Calentamiento más gradual, menor intensidad inicial",
+        "humedad_alta": "Monitorear hidratación, reducir intensidad si es necesario"
+      },
+      "calentamiento_por_objetivo": {
+        "fuerza_maxima": {
+          "duracion": "15-20 minutos",
+          "enfasis": "Movilidad articular específica + series de aproximación con peso",
+          "ejemplo": "Movilidad → Sentadilla sin peso x15 → 50% x8 → 70% x5 → 85% x3"
+        },
+        "hipertrofia": {
+          "duracion": "12-15 minutos",
+          "enfasis": "Activación muscular + 2-3 series ligeras del primer ejercicio",
+          "ejemplo": "Cardio → Movilidad → Activación + Peso ligero x12-15 reps"
+        },
+        "cardio_intenso": {
+          "duracion": "10-15 minutos",
+          "enfasis": "Cardio progresivo + estiramientos dinámicos",
+          "ejemplo": "Jogging 5 min → Estiramientos dinámicos → Sprints progresivos 50-70-90%"
+        },
+        "flexibilidad_yoga": {
+          "duracion": "5-10 minutos",
+          "enfasis": "Cardio muy ligero + respiración",
+          "ejemplo": "Caminata suave → Respiración profunda → Sun salutations"
+        },
+        "deportes_contacto": {
+          "duracion": "20-25 minutos",
+          "enfasis": "Completo: cardio + movilidad + activación + drills específicos",
+          "ejemplo": "Todo el protocolo completo incluyendo movimientos específicos del deporte"
+        }
+      }
+    }
+  }
