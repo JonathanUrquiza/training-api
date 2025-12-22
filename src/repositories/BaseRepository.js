@@ -1,6 +1,6 @@
 /**
  * BaseRepository
- * Repository Pattern - Abstract base class for PostgreSQL repositories
+ * Repository Pattern - Abstract base class for MySQL repositories
  * 
  * Provides common CRUD operations and query building functionality.
  */
@@ -19,7 +19,7 @@ class BaseRepository extends IRepository {
    * Find entity by ID
    */
   async findById(id) {
-    const query = `SELECT * FROM ${this.tableName} WHERE id = $1`;
+    const query = `SELECT * FROM ${this.tableName} WHERE id = ?`;
     const result = await this.db.query(query, [id]);
     
     if (result.rows.length === 0) {
@@ -46,9 +46,9 @@ class BaseRepository extends IRepository {
     const conditions = [];
 
     // Build WHERE clause from filters
-    Object.entries(filters).forEach(([key, value], index) => {
+    Object.entries(filters).forEach(([key, value]) => {
       if (value !== undefined && value !== null) {
-        conditions.push(`${key} = $${index + 1}`);
+        conditions.push(`${key} = ?`);
         values.push(value);
       }
     });
@@ -58,7 +58,7 @@ class BaseRepository extends IRepository {
     }
 
     query += ` ORDER BY ${orderBy} ${orderDir}`;
-    query += ` LIMIT $${values.length + 1} OFFSET $${values.length + 2}`;
+    query += ` LIMIT ? OFFSET ?`;
     values.push(limit, offset);
 
     const result = await this.db.query(query, values);
@@ -84,15 +84,22 @@ class BaseRepository extends IRepository {
 
     const columns = Object.keys(data);
     const values = Object.values(data);
-    const placeholders = columns.map((_, i) => `$${i + 1}`);
+    const placeholders = columns.map(() => `?`);
 
     const query = `
       INSERT INTO ${this.tableName} (${columns.join(', ')})
       VALUES (${placeholders.join(', ')})
-      RETURNING *
     `;
 
-    const result = await this.db.query(query, values);
+    await this.db.query(query, values);
+    
+    // Get the inserted row using LAST_INSERT_ID()
+    const pool = this.db.getPool();
+    const [insertResult] = await pool.execute('SELECT LAST_INSERT_ID() as id');
+    const insertId = insertResult[0].id;
+    
+    const selectQuery = `SELECT * FROM ${this.tableName} WHERE id = ?`;
+    const result = await this.db.query(selectQuery, [insertId]);
     return this.EntityClass.fromDatabase(result.rows[0]);
   }
 
@@ -113,16 +120,20 @@ class BaseRepository extends IRepository {
 
     const columns = Object.keys(updated);
     const values = Object.values(updated);
-    const setClause = columns.map((col, i) => `${col} = $${i + 1}`).join(', ');
+    const setClause = columns.map(() => `?`).join(', ');
+    const setColumns = columns.map(col => `${col} = ?`).join(', ');
 
     const query = `
       UPDATE ${this.tableName}
-      SET ${setClause}
-      WHERE id = $${values.length + 1}
-      RETURNING *
+      SET ${setColumns}
+      WHERE id = ?
     `;
 
-    const result = await this.db.query(query, [...values, id]);
+    await this.db.query(query, [...values, id]);
+    
+    // Fetch the updated row
+    const selectQuery = `SELECT * FROM ${this.tableName} WHERE id = ?`;
+    const result = await this.db.query(selectQuery, [id]);
     return this.EntityClass.fromDatabase(result.rows[0]);
   }
 
@@ -130,7 +141,7 @@ class BaseRepository extends IRepository {
    * Delete entity
    */
   async delete(id) {
-    const query = `DELETE FROM ${this.tableName} WHERE id = $1 RETURNING id`;
+    const query = `DELETE FROM ${this.tableName} WHERE id = ?`;
     const result = await this.db.query(query, [id]);
     return result.rowCount > 0;
   }
@@ -143,9 +154,9 @@ class BaseRepository extends IRepository {
     const values = [];
     const conditions = [];
 
-    Object.entries(filters).forEach(([key, value], index) => {
+    Object.entries(filters).forEach(([key, value]) => {
       if (value !== undefined && value !== null) {
-        conditions.push(`${key} = $${index + 1}`);
+        conditions.push(`${key} = ?`);
         values.push(value);
       }
     });
@@ -162,9 +173,9 @@ class BaseRepository extends IRepository {
    * Check if entity exists
    */
   async exists(id) {
-    const query = `SELECT EXISTS(SELECT 1 FROM ${this.tableName} WHERE id = $1)`;
+    const query = `SELECT COUNT(*) as count FROM ${this.tableName} WHERE id = ?`;
     const result = await this.db.query(query, [id]);
-    return result.rows[0].exists;
+    return parseInt(result.rows[0].count, 10) > 0;
   }
 
   /**
@@ -174,12 +185,12 @@ class BaseRepository extends IRepository {
     const client = await this.db.getClient();
     
     try {
-      await client.query('BEGIN');
+      await client.execute('START TRANSACTION');
       const result = await callback(client);
-      await client.query('COMMIT');
+      await client.execute('COMMIT');
       return result;
     } catch (error) {
-      await client.query('ROLLBACK');
+      await client.execute('ROLLBACK');
       throw error;
     } finally {
       client.release();

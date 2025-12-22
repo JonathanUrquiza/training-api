@@ -1,21 +1,21 @@
 /**
- * PostgresBridge
- * Bridge Pattern - PostgreSQL implementation
+ * MySQLBridge
+ * Bridge Pattern - MySQL implementation
  * 
- * Concrete implementation of the data bridge for PostgreSQL.
+ * Concrete implementation of the data bridge for MySQL.
  * This allows easy swapping of the database backend without changing service logic.
  */
 const IDataBridge = require('./interfaces/IDataBridge');
 const db = require('../config/database');
 
-class PostgresBridge extends IDataBridge {
+class MySQLBridge extends IDataBridge {
   constructor() {
     super();
     this.db = db;
   }
 
   getSourceName() {
-    return 'PostgreSQL';
+    return 'MySQL';
   }
 
   /**
@@ -31,9 +31,27 @@ class PostgresBridge extends IDataBridge {
    * Execute a write operation (INSERT/UPDATE)
    */
   async write(operation, data) {
-    const { query, values } = this.buildWriteQuery(operation, data);
-    const result = await this.db.query(query, values);
-    return result.rows[0];
+    const writeQueryData = this.buildWriteQuery(operation, data);
+    const { query, values } = writeQueryData;
+    const { table, id } = data;
+    
+    const pool = this.db.getPool();
+    await pool.execute(query, values);
+    
+    // For MySQL, we need to fetch the inserted/updated row separately
+    if (id) {
+      // UPDATE - fetch updated row
+      const selectQuery = `SELECT * FROM ${table} WHERE id = ?`;
+      const result = await this.db.query(selectQuery, [id]);
+      return result.rows[0];
+    } else {
+      // INSERT - get last insert ID
+      const [insertResult] = await pool.execute('SELECT LAST_INSERT_ID() as id');
+      const insertId = insertResult[0].id;
+      const selectQuery = `SELECT * FROM ${table} WHERE id = ?`;
+      const result = await this.db.query(selectQuery, [insertId]);
+      return result.rows[0];
+    }
   }
 
   /**
@@ -42,15 +60,13 @@ class PostgresBridge extends IDataBridge {
   async remove(operation, params) {
     const { table, id, userId } = params;
     
-    let query = `DELETE FROM ${table} WHERE id = $1`;
+    let query = `DELETE FROM ${table} WHERE id = ?`;
     const values = [id];
     
     if (userId) {
-      query += ` AND user_id = $2`;
+      query += ` AND user_id = ?`;
       values.push(userId);
     }
-    
-    query += ` RETURNING id`;
     
     const result = await this.db.query(query, values);
     return result.rowCount > 0;
@@ -64,7 +80,7 @@ class PostgresBridge extends IDataBridge {
     const results = [];
     
     try {
-      await client.query('BEGIN');
+      await client.execute('START TRANSACTION');
       
       for (const op of operations) {
         const { type, operation, params, data } = op;
@@ -79,22 +95,35 @@ class PostgresBridge extends IDataBridge {
             
           case 'write':
             const writeQuery = this.buildWriteQuery(operation, data);
-            result = await client.query(writeQuery.query, writeQuery.values);
-            results.push(result.rows[0]);
+            const { query, values } = writeQuery;
+            await client.execute(query, values);
+            
+            // Fetch the inserted/updated row
+            if (data.id) {
+              const selectQuery = `SELECT * FROM ${data.table} WHERE id = ?`;
+              result = await client.query(selectQuery, [data.id]);
+              results.push(result.rows[0]);
+            } else {
+              const [insertResult] = await client.execute('SELECT LAST_INSERT_ID() as id');
+              const insertId = insertResult[0].id;
+              const selectQuery = `SELECT * FROM ${data.table} WHERE id = ?`;
+              result = await client.query(selectQuery, [insertId]);
+              results.push(result.rows[0]);
+            }
             break;
             
           case 'remove':
-            const deleteQuery = `DELETE FROM ${params.table} WHERE id = $1 RETURNING id`;
+            const deleteQuery = `DELETE FROM ${params.table} WHERE id = ?`;
             result = await client.query(deleteQuery, [params.id]);
             results.push(result.rowCount > 0);
             break;
         }
       }
       
-      await client.query('COMMIT');
+      await client.execute('COMMIT');
       return results;
     } catch (error) {
-      await client.query('ROLLBACK');
+      await client.execute('ROLLBACK');
       throw error;
     } finally {
       client.release();
@@ -111,13 +140,13 @@ class PostgresBridge extends IDataBridge {
     const values = [];
     const conditions = [];
     
-    Object.entries(where).forEach(([key, value], index) => {
+    Object.entries(where).forEach(([key, value]) => {
       if (value !== undefined && value !== null) {
         if (typeof value === 'object' && value.operator) {
-          conditions.push(`${key} ${value.operator} $${index + 1}`);
+          conditions.push(`${key} ${value.operator} ?`);
           values.push(value.value);
         } else {
-          conditions.push(`${key} = $${index + 1}`);
+          conditions.push(`${key} = ?`);
           values.push(value);
         }
       }
@@ -132,12 +161,12 @@ class PostgresBridge extends IDataBridge {
     }
     
     if (limit) {
-      query += ` LIMIT $${values.length + 1}`;
+      query += ` LIMIT ?`;
       values.push(limit);
     }
     
     if (offset) {
-      query += ` OFFSET $${values.length + 1}`;
+      query += ` OFFSET ?`;
       values.push(offset);
     }
     
@@ -159,13 +188,13 @@ class PostgresBridge extends IDataBridge {
       
       const columns = Object.keys(updates);
       const values = Object.values(updates);
-      const setClause = columns.map((col, i) => `${col} = $${i + 1}`).join(', ');
+      const setClause = columns.map(() => `?`).join(', ');
+      const setColumns = columns.map(col => `${col} = ?`).join(', ');
       
       const query = `
         UPDATE ${table}
-        SET ${setClause}
-        WHERE id = $${values.length + 1}
-        RETURNING *
+        SET ${setColumns}
+        WHERE id = ?
       `;
       
       return { query, values: [...values, id] };
@@ -176,12 +205,11 @@ class PostgresBridge extends IDataBridge {
       
       const columns = Object.keys(insertData);
       const values = Object.values(insertData);
-      const placeholders = columns.map((_, i) => `$${i + 1}`);
+      const placeholders = columns.map(() => `?`);
       
       const query = `
         INSERT INTO ${table} (${columns.join(', ')})
         VALUES (${placeholders.join(', ')})
-        RETURNING *
       `;
       
       return { query, values };
@@ -209,5 +237,5 @@ class PostgresBridge extends IDataBridge {
   }
 }
 
-module.exports = new PostgresBridge();
+module.exports = new MySQLBridge();
 

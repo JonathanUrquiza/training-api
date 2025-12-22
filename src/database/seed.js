@@ -10,18 +10,23 @@ async function seed() {
   console.log('🌱 Starting database seeding...\n');
 
   try {
-    db.initialize();
+    await db.initialize();
 
     // Create test user
     const hashedPassword = await bcrypt.hash('password123', 10);
     
-    const userResult = await db.query(`
+    // MySQL uses INSERT ... ON DUPLICATE KEY UPDATE instead of ON CONFLICT
+    await db.query(`
       INSERT INTO users (email, password, name, current_level, workouts_completed)
-      VALUES ($1, $2, $3, $4, $5)
-      ON CONFLICT (email) DO UPDATE SET name = EXCLUDED.name
-      RETURNING id
+      VALUES (?, ?, ?, ?, ?)
+      ON DUPLICATE KEY UPDATE name = VALUES(name)
     `, ['demo@training.com', hashedPassword, 'Demo User', 'Principiante', 0]);
 
+    // Get the user ID
+    const userResult = await db.query(
+      'SELECT id FROM users WHERE email = ?',
+      ['demo@training.com']
+    );
     const userId = userResult.rows[0].id;
     console.log('✅ Created demo user (demo@training.com / password123)\n');
 
@@ -35,7 +40,7 @@ async function seed() {
     for (const goal of goals) {
       await db.query(`
         INSERT INTO goals (user_id, description, type, target_value, current_value)
-        VALUES ($1, $2, $3, $4, $5)
+        VALUES (?, ?, ?, ?, ?)
       `, [userId, goal.description, goal.type, goal.target, goal.current]);
     }
     console.log(`✅ Created ${goals.length} sample goals\n`);
@@ -51,10 +56,11 @@ async function seed() {
     ];
 
     for (const record of records) {
+      const daysAgo = Math.floor(Math.random() * 30);
       await db.query(`
         INSERT INTO records (user_id, exercise, type, value, is_pr, date)
-        VALUES ($1, $2, $3, $4, $5, NOW() - INTERVAL '${Math.floor(Math.random() * 30)} days')
-      `, [userId, record.exercise, record.type, record.value, record.isPR]);
+        VALUES (?, ?, ?, ?, ?, DATE_SUB(NOW(), INTERVAL ? DAY))
+      `, [userId, record.exercise, record.type, record.value, record.isPR, daysAgo]);
     }
     console.log(`✅ Created ${records.length} sample records\n`);
 

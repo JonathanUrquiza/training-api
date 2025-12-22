@@ -14,7 +14,7 @@ class UserRepository extends BaseRepository {
    * Find user by email
    */
   async findByEmail(email) {
-    const query = `SELECT * FROM ${this.tableName} WHERE email = $1`;
+    const query = `SELECT * FROM ${this.tableName} WHERE email = ?`;
     const result = await this.db.query(query, [email.toLowerCase()]);
     
     if (result.rows.length === 0) {
@@ -28,18 +28,16 @@ class UserRepository extends BaseRepository {
    * Check if email exists
    */
   async emailExists(email, excludeId = null) {
-    let query = `SELECT EXISTS(SELECT 1 FROM ${this.tableName} WHERE email = $1`;
+    let query = `SELECT COUNT(*) as count FROM ${this.tableName} WHERE email = ?`;
     const values = [email.toLowerCase()];
     
     if (excludeId) {
-      query += ` AND id != $2`;
+      query += ` AND id != ?`;
       values.push(excludeId);
     }
     
-    query += `)`;
-    
     const result = await this.db.query(query, values);
-    return result.rows[0].exists;
+    return parseInt(result.rows[0].count, 10) > 0;
   }
 
   /**
@@ -48,12 +46,15 @@ class UserRepository extends BaseRepository {
   async updateLevel(userId, level, workoutsCompleted) {
     const query = `
       UPDATE ${this.tableName}
-      SET current_level = $1, workouts_completed = $2, updated_at = NOW()
-      WHERE id = $3
-      RETURNING *
+      SET current_level = ?, workouts_completed = ?, updated_at = NOW()
+      WHERE id = ?
     `;
     
-    const result = await this.db.query(query, [level, workoutsCompleted, userId]);
+    await this.db.query(query, [level, workoutsCompleted, userId]);
+    
+    // Fetch the updated row
+    const selectQuery = `SELECT * FROM ${this.tableName} WHERE id = ?`;
+    const result = await this.db.query(selectQuery, [userId]);
     return User.fromDatabase(result.rows[0]);
   }
 
@@ -64,11 +65,14 @@ class UserRepository extends BaseRepository {
     const query = `
       UPDATE ${this.tableName}
       SET workouts_completed = workouts_completed + 1, updated_at = NOW()
-      WHERE id = $1
-      RETURNING *
+      WHERE id = ?
     `;
     
-    const result = await this.db.query(query, [userId]);
+    await this.db.query(query, [userId]);
+    
+    // Fetch the updated row
+    const selectQuery = `SELECT * FROM ${this.tableName} WHERE id = ?`;
+    const result = await this.db.query(selectQuery, [userId]);
     return User.fromDatabase(result.rows[0]);
   }
 
@@ -80,7 +84,7 @@ class UserRepository extends BaseRepository {
       SELECT id, name, current_level, workouts_completed
       FROM ${this.tableName}
       ORDER BY workouts_completed DESC
-      LIMIT $1
+      LIMIT ?
     `;
     
     const result = await this.db.query(query, [limit]);

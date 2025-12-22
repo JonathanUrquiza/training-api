@@ -29,12 +29,12 @@ const errorHandler = (err, req, res, next) => {
     statusCode = 400;
   } else if (err.name === 'UnauthorizedError') {
     statusCode = 401;
-  } else if (err.code === '23505') {
-    // PostgreSQL unique violation
+  } else if (err.code === 'ER_DUP_ENTRY' || err.code === 1062) {
+    // MySQL unique violation
     statusCode = 409;
     message = 'Resource already exists';
-  } else if (err.code === '23503') {
-    // PostgreSQL foreign key violation
+  } else if (err.code === 'ER_NO_REFERENCED_ROW_2' || err.code === 1452) {
+    // MySQL foreign key violation
     statusCode = 400;
     message = 'Invalid reference';
   }

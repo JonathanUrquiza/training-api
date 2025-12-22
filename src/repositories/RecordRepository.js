@@ -19,9 +19,9 @@ class RecordRepository extends BaseRepository {
     
     const query = `
       SELECT * FROM ${this.tableName}
-      WHERE user_id = $1 
-        AND LOWER(exercise) = LOWER($2) 
-        AND type = $3
+      WHERE user_id = ? 
+        AND LOWER(exercise) = LOWER(?) 
+        AND type = ?
       ORDER BY value ${orderDir}
       LIMIT 1
     `;
@@ -36,9 +36,9 @@ class RecordRepository extends BaseRepository {
   async findExerciseHistory(userId, exercise, type) {
     const query = `
       SELECT * FROM ${this.tableName}
-      WHERE user_id = $1 
-        AND LOWER(exercise) = LOWER($2) 
-        AND type = $3
+      WHERE user_id = ? 
+        AND LOWER(exercise) = LOWER(?) 
+        AND type = ?
       ORDER BY date ASC
     `;
     
@@ -50,24 +50,34 @@ class RecordRepository extends BaseRepository {
    * Find all PRs (best record for each exercise)
    */
   async findAllPRs(userId, type = null) {
-    let query = `
-      SELECT DISTINCT ON (LOWER(exercise), type) *
-      FROM ${this.tableName}
-      WHERE user_id = $1
-    `;
-    
+    // MySQL doesn't support DISTINCT ON, so we use a subquery
     const values = [userId];
+    let typeFilter = '';
     
     if (type) {
-      query += ` AND type = $2`;
+      typeFilter = ' AND type = ?';
       values.push(type);
     }
     
-    // For each exercise/type combo, get the best
-    query += `
-      ORDER BY LOWER(exercise), type, 
-        CASE WHEN type = 'time' THEN value ELSE -value END ASC
+    const query = `
+      SELECT r1.* FROM ${this.tableName} r1
+      INNER JOIN (
+        SELECT 
+          LOWER(exercise) as exercise_lower,
+          type,
+          CASE WHEN type = 'time' THEN MIN(value) ELSE MAX(value) END as best_value
+        FROM ${this.tableName}
+        WHERE user_id = ?${typeFilter}
+        GROUP BY LOWER(exercise), type
+      ) r2 ON LOWER(r1.exercise) = r2.exercise_lower 
+        AND r1.type = r2.type
+        AND r1.value = r2.best_value
+      WHERE r1.user_id = ?
+      ORDER BY LOWER(r1.exercise), r1.type
     `;
+    
+    // Add userId again for the WHERE clause
+    values.push(userId);
     
     const result = await this.db.query(query, values);
     return result.rows.map(row => Record.fromDatabase(row));
@@ -80,7 +90,7 @@ class RecordRepository extends BaseRepository {
     const query = `
       SELECT DISTINCT exercise
       FROM ${this.tableName}
-      WHERE user_id = $1
+      WHERE user_id = ?
       ORDER BY exercise
     `;
     
@@ -139,9 +149,9 @@ class RecordRepository extends BaseRepository {
   async getRecentPRs(userId, limit = 5) {
     const query = `
       SELECT * FROM ${this.tableName}
-      WHERE user_id = $1 AND is_pr = true
+      WHERE user_id = ? AND is_pr = true
       ORDER BY date DESC
-      LIMIT $2
+      LIMIT ?
     `;
     
     const result = await this.db.query(query, [userId, limit]);
@@ -156,9 +166,9 @@ class RecordRepository extends BaseRepository {
       SELECT 
         type,
         COUNT(*) as total_records,
-        COUNT(*) FILTER (WHERE is_pr = true) as prs
+        SUM(CASE WHEN is_pr = true THEN 1 ELSE 0 END) as prs
       FROM ${this.tableName}
-      WHERE user_id = $1
+      WHERE user_id = ?
       GROUP BY type
     `;
     

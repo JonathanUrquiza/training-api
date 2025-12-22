@@ -16,7 +16,7 @@ class WorkoutRepository extends BaseRepository {
   async findByDateRange(userId, startDate, endDate) {
     const query = `
       SELECT * FROM ${this.tableName}
-      WHERE user_id = $1 AND date >= $2 AND date <= $3
+      WHERE user_id = ? AND date >= ? AND date <= ?
       ORDER BY date DESC
     `;
     
@@ -41,7 +41,7 @@ class WorkoutRepository extends BaseRepository {
     const query = `
       SELECT level, COUNT(*) as count
       FROM ${this.tableName}
-      WHERE user_id = $1 AND completed = true
+      WHERE user_id = ? AND completed = true
       GROUP BY level
     `;
     
@@ -58,18 +58,18 @@ class WorkoutRepository extends BaseRepository {
   async getWeeklyStats(userId, weeks = 4) {
     const query = `
       SELECT 
-        DATE_TRUNC('week', date) as week,
+        YEARWEEK(date, 1) as week,
         COUNT(*) as count,
         SUM(duration) as total_duration
       FROM ${this.tableName}
-      WHERE user_id = $1 
+      WHERE user_id = ? 
         AND completed = true
-        AND date >= NOW() - INTERVAL '${weeks} weeks'
-      GROUP BY DATE_TRUNC('week', date)
+        AND date >= DATE_SUB(NOW(), INTERVAL ? WEEK)
+      GROUP BY YEARWEEK(date, 1)
       ORDER BY week DESC
     `;
     
-    const result = await this.db.query(query, [userId]);
+    const result = await this.db.query(query, [userId, weeks]);
     return result.rows.map(row => ({
       week: row.week,
       count: parseInt(row.count, 10),
@@ -87,7 +87,7 @@ class WorkoutRepository extends BaseRepository {
     const query = `
       SELECT date, level, completed, duration
       FROM ${this.tableName}
-      WHERE user_id = $1 AND date >= $2 AND date <= $3
+      WHERE user_id = ? AND date >= ? AND date <= ?
       ORDER BY date
     `;
     
@@ -102,11 +102,11 @@ class WorkoutRepository extends BaseRepository {
     const query = `
       SELECT 
         COUNT(*) as total_workouts,
-        COUNT(*) FILTER (WHERE completed = true) as completed_workouts,
-        SUM(duration) FILTER (WHERE completed = true) as total_duration,
-        AVG(duration) FILTER (WHERE completed = true) as avg_duration
+        SUM(CASE WHEN completed = true THEN 1 ELSE 0 END) as completed_workouts,
+        SUM(CASE WHEN completed = true THEN duration ELSE 0 END) as total_duration,
+        AVG(CASE WHEN completed = true THEN duration ELSE NULL END) as avg_duration
       FROM ${this.tableName}
-      WHERE user_id = $1
+      WHERE user_id = ?
     `;
     
     const result = await this.db.query(query, [userId]);
@@ -127,11 +127,14 @@ class WorkoutRepository extends BaseRepository {
     const query = `
       UPDATE ${this.tableName}
       SET completed = true, updated_at = NOW()
-      WHERE id = $1
-      RETURNING *
+      WHERE id = ?
     `;
     
-    const result = await this.db.query(query, [workoutId]);
+    await this.db.query(query, [workoutId]);
+    
+    // Fetch the updated row
+    const selectQuery = `SELECT * FROM ${this.tableName} WHERE id = ?`;
+    const result = await this.db.query(selectQuery, [workoutId]);
     return Workout.fromDatabase(result.rows[0]);
   }
 }

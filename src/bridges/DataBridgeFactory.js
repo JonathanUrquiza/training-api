@@ -4,16 +4,13 @@
  * 
  * This allows easy switching between different database implementations.
  */
-const PostgresBridge = require('./PostgresBridge');
+const MySQLBridge = require('./PostgresBridge');
 
 class DataBridgeFactory {
   constructor() {
     this.bridges = {
-      postgres: PostgresBridge,
-      postgresql: PostgresBridge,
-      // Future implementations can be added here:
-      // mongodb: MongoDBBridge,
-      // mysql: MySQLBridge,
+      mysql: MySQLBridge,
+      mariadb: MySQLBridge,
     };
     
     this.currentBridge = null;
@@ -22,7 +19,7 @@ class DataBridgeFactory {
   /**
    * Get the data bridge based on configuration
    */
-  getBridge(type = 'postgres') {
+  getBridge(type = 'mysql') {
     if (this.currentBridge) {
       return this.currentBridge;
     }

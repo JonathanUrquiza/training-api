@@ -16,8 +16,8 @@ class GoalRepository extends BaseRepository {
   async findActive(userId) {
     const query = `
       SELECT * FROM ${this.tableName}
-      WHERE user_id = $1 AND completed = false
-      ORDER BY deadline ASC NULLS LAST, created_at DESC
+      WHERE user_id = ? AND completed = false
+      ORDER BY deadline IS NULL, deadline ASC, created_at DESC
     `;
     
     const result = await this.db.query(query, [userId]);
@@ -30,9 +30,9 @@ class GoalRepository extends BaseRepository {
   async findCompleted(userId, limit = 10) {
     const query = `
       SELECT * FROM ${this.tableName}
-      WHERE user_id = $1 AND completed = true
+      WHERE user_id = ? AND completed = true
       ORDER BY updated_at DESC
-      LIMIT $2
+      LIMIT ?
     `;
     
     const result = await this.db.query(query, [userId, limit]);
@@ -70,12 +70,15 @@ class GoalRepository extends BaseRepository {
 
     const query = `
       UPDATE ${this.tableName}
-      SET current_value = $1, completed = $2, updated_at = NOW()
-      WHERE id = $3
-      RETURNING *
+      SET current_value = ?, completed = ?, updated_at = NOW()
+      WHERE id = ?
     `;
     
-    const result = await this.db.query(query, [currentValue, completed, goalId]);
+    await this.db.query(query, [currentValue, completed, goalId]);
+    
+    // Fetch the updated row
+    const selectQuery = `SELECT * FROM ${this.tableName} WHERE id = ?`;
+    const result = await this.db.query(selectQuery, [goalId]);
     return Goal.fromDatabase(result.rows[0]);
   }
 
@@ -95,11 +98,11 @@ class GoalRepository extends BaseRepository {
     const query = `
       SELECT 
         COUNT(*) as total,
-        COUNT(*) FILTER (WHERE completed = true) as completed,
-        COUNT(*) FILTER (WHERE completed = false AND (deadline IS NULL OR deadline >= NOW())) as active,
-        COUNT(*) FILTER (WHERE completed = false AND deadline < NOW()) as overdue
+        SUM(CASE WHEN completed = true THEN 1 ELSE 0 END) as completed,
+        SUM(CASE WHEN completed = false AND (deadline IS NULL OR deadline >= NOW()) THEN 1 ELSE 0 END) as active,
+        SUM(CASE WHEN completed = false AND deadline < NOW() THEN 1 ELSE 0 END) as overdue
       FROM ${this.tableName}
-      WHERE user_id = $1
+      WHERE user_id = ?
     `;
     
     const result = await this.db.query(query, [userId]);

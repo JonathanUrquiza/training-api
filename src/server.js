@@ -98,7 +98,8 @@ async function loadExerciseData() {
     oly: 'oly.json',
     musculacion: 'musculacion.json',
     cardio: 'cardio.json',
-    crossfit: 'crossfit.json'
+    crossfit: 'crossfit.json',
+    herowod: 'herowod.json' // WODs completos de CrossFit
   };
 
   for (const [key, filename] of Object.entries(files)) {
@@ -135,9 +136,8 @@ async function loadExerciseData() {
 // Start server
 async function start() {
   try {
-    // Initialize database connection
-    db.initialize();
-    console.log('✅ Database connected');
+    // Initialize database connection (wait for it to complete)
+    await db.initialize();
 
     // Load exercise data
     await loadExerciseData();
